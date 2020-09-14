@@ -1,1 +1,1 @@
-!Welcome to the Cap-Stone wiki!
+Welcome to the Cap-Stone wiki
