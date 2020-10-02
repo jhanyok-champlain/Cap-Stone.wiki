@@ -6,3 +6,5 @@
 |    |  This will be vital to take in order for us to engineer alerts to the degree that separates our elk stack from normal elk stacks. |
 |  3 | [Competition, in order to ensure we are doing things a little differently](https://www.exabeam.com/wp-content/uploads/2019/08/EXA_Solution-Brief_CrowdStrike_819.pdf)
 |    |  Important to differentiate our self from CrowdStrike with this project |
+|  4 | [install vyos on gns](https://wiki.vyos.net/wiki/VyOS_on_GNS3) |
+|    | This is important to install a router that we will eventually use for Netflow |
