@@ -13,5 +13,9 @@
 |  6 | [Netflow info 2](https://en.wikipedia.org/wiki/NetFlow) |
 |    | Low level understanding of Netflow from wiki |
 |  7 | [Logging netflow logs from vyos](https://www.noction.com/blog/configuring-netflow-on-vyos-and-huawei-network-devices) |
-|    |  This will help with configuring and understanding netflow logs through vyos. 
-|  8 | 
+|    |  This will help with configuring and understanding netflow logs through vyos. |
+|  8 | [youtube video to help setup gns3](https://www.youtube.com/watch?v=Ibe3hgP8gCA&list=PLhfrWIlLOoKNFP_e5xcx5e2GDJIgk3ep6) |
+|    | This helped us setup gns3 for the first time. |
+|  9 | [netflow for cybersecurity](https://www.ciscopress.com/articles/article.asp?p=2812391&seqNum=5) |
+|    | This will help us ground what we can do with netflow logs in relation to security. |
+|  10| 
