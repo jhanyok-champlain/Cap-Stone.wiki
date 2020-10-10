@@ -8,3 +8,6 @@
 |    | gns3 information which e will use to organize our network |
 |  4 | [install vyos on gns](https://wiki.vyos.net/wiki/VyOS_on_GNS3) |
 |    | This is important to install a router that we will eventually use for Netflow |
+|  5 | [NetFlow info 1](https://www.solarwinds.com/netflow-traffic-analyzer/use-cases/what-is-netflow) |
+|    | This will useful to understanding basic netflow. |
+|  6 | 
