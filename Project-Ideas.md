@@ -6,4 +6,4 @@
 * Successfully configure networking between the internet and our vyos box on GNS3
 * Deploy and configure the networking for at least one linux and one windows host
 * Set up a logging server and begin collecting logs from hosts
-* Learn how to share the GNS3 file properly so that everything still works / OR / Set up GNS3 on a shared server so we can both access it
+* Learn how to share the GNS3 file properly so that everything still works / **OR** / Set up GNS3 on a shared server so we can both access it
