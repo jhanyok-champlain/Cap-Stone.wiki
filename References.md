@@ -10,4 +10,8 @@
 |    | This is important to install a router that we will eventually use for Netflow |
 |  5 | [NetFlow info 1](https://www.solarwinds.com/netflow-traffic-analyzer/use-cases/what-is-netflow) |
 |    | This will useful to understanding basic netflow. |
-|  6 | 
+|  6 | [Netflow info 2](https://en.wikipedia.org/wiki/NetFlow) |
+|    | Low level understanding of Netflow from wiki |
+|  7 | [Logging netflow logs from vyos](https://www.noction.com/blog/configuring-netflow-on-vyos-and-huawei-network-devices) |
+|    |  This will help with configuring and understanding netflow logs through vyos. 
+|  8 | 
