@@ -1,5 +1,5 @@
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/MindMap%20Capstone%20(1).png)
-
+---
 # `Decomposition`
 ---
 ### `ELK STACK`
