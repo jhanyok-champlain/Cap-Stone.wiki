@@ -40,7 +40,8 @@
 ---
 ### `LAN`
 ---
-
+##### This is going to be the primary environment which we monitor netflow for this project
+ 
 ---
 ### `Active Directory`
 ---
