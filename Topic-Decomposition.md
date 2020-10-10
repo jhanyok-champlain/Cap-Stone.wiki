@@ -1,29 +1,30 @@
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/MindMap%20Capstone%20(1).png)
 
-# All the Things
-
-## ELK STACK
+---
+# Decomposition
+---
+### ELK STACK
+---
 This will not be insanely difficult because both of us are actively learning about ELK as the year goes on in either internship or classes, but it will still be a challenge to add our own ideas, alerts, searches, dashboards, scripts, etc. to this stack.
 
-### Alerts?
+##### Alerts?
 Alerts to either phone, email, or wherever when certain attacks are detected.
 
-## Custom Crafted Searches
+##### Custom Crafted Searches
 Our APT research may help us craft specific searches in ELK to find information that otherwise wouldn't be obviously important.
 
-### Security scripts?
+##### Security scripts?
 Possibly write scripts that when something is detected will be ran to counter said attack. Possibly a script for whitelisting a given IP address when it tries to make an unauthorized connection more than X amount of times in a given period of time.
 
-### Dashboards
+##### Dashboards
 Display averages over time of different data we collect.
 
-## RESEARCH APT groups / attacks and modus operandi
+---
+# RESEARCH APT groups / attacks and modus operandi
+---
+### Determine possible precursors to attacks through netflow monitoring - This will help us create useful dashboards and retrieve statistics that are actually useful.
 
-### Determine possible precursors to attacks through netflow monitoring
-This will help us create useful dashboards and retrieve statistics that are actually useful.
-
-### Determine patterns that occur when an attack is happening
-If we can determine attack patterns regarding netflow, we could try and write scripts to counter or neutralize these threats which ELK would run when something was detected.
+### Determine patterns that occur when an attack is happening - If we can determine attack patterns regarding netflow, we could try and write scripts to counter or neutralize these threats which ELK would run when something was detected.
 
 ## Rsyslog Server
 This server will be the rsyslog server which should receive logs from most of the hosts on the network, then push them into ELK. This server may also be able to intake all network related logs from the proxy server, but unsure of that yet.
