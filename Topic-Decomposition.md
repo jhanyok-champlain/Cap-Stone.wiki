@@ -22,10 +22,12 @@
 ### `Rsyslog Server`
 ---
 ##### This server will be the rsyslog server which should receive logs from most of the hosts on the network, then push them into ELK. This server may also be able to intake all network related logs from the proxy server, but unsure of that yet.
+
 ---
-### Different variations of SIEMS to gather data for ELK. Zeek? Solarwinds? Velociraptor?
+### `SIEMS to gather data for ELK`
 ---
-##### Most likely will try to incorporate other SIEMS into the network to send to ELK, but not familiar enough with ELK to know it's capability and what is necessary and what is not.
+##### Most likely will try to incorporate other SIEMS into the network to send to ELK, but not familiar enough with ELK to know it's capability and what is necessary and what is not. Velociraptor? Zeek? SolarWinds? WinlogBeat?
+
 ---
 ### `Firewall / Router`
 ---
