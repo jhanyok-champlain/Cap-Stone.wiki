@@ -18,4 +18,5 @@
 |    | This helped us setup gns3 for the first time. |
 |  9 | [netflow for cybersecurity](https://www.ciscopress.com/articles/article.asp?p=2812391&seqNum=5) |
 |    | This will help us ground what we can do with netflow logs in relation to security. |
-|  10| 
+|  10| [Log and NetFlow collection and processing](https://www.manageengine.com/log-management/siem/log-netflow-collection-processing.html) |
+|    | Applying the netflow logs to current security logging. 
