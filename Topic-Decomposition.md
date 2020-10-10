@@ -19,11 +19,11 @@ Display averages over time of different data we collect.
 
 ## RESEARCH APT groups / attacks and modus operandi
 
-### Determine possible precursors to attacks through endpoint monitoring
+### Determine possible precursors to attacks through netflow monitoring
 This will help us create useful dashboards and retrieve statistics that are actually useful.
 
 ### Determine patterns that occur when an attack is happening
-If we can determine attack patterns regarding endpoint connections / endpoint security, we could try and write scripts to counter or neutralize these threats which ELK would run when something was detected.
+If we can determine attack patterns regarding netflow, we could try and write scripts to counter or neutralize these threats which ELK would run when something was detected.
 
 ## Rsyslog Server
 This server will be the rsyslog server which should receive logs from most of the hosts on the network, then push them into ELK. This server may also be able to intake all network related logs from the proxy server, but unsure of that yet.
@@ -36,7 +36,7 @@ Most likely will try to incorporate other SIEMS into the network to send to ELK,
 This is important to include devices that could be vulnerable. It may be tasking to find a relevant IOT device or mobile device with a vulnerability that has not been patched. We want to include hosts that we can then use later as the victims of attacks that we conduct and create alerts for.
 
 ## Proxy Server
-The proxy server will be able to monitor network traffic entering and exiting and know the specifics. This is more general network security versus endpoint security specifically. This may be able to send directly to ELK or may need to send to rsyslog server to then send to ELK. It might make more sense to have all logs that can be sent to rsyslog coming from one server, but this is not a decision for now.
+The proxy server will be able to monitor network traffic entering and exiting and know the specifics. This may be able to send directly to ELK or may need to send to rsyslog server to then send to ELK. It might make more sense to have all logs that can be sent to rsyslog coming from one server, but this is not a decision for now.
 
 ## LAN
 
