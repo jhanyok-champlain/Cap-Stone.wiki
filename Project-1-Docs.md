@@ -13,7 +13,9 @@ Name it whatever, for this example we will use ``Ubuntu``
 
 Make sure on console type to choose vnc, as this will give the visual output. 
 
-We are going to choose New image under disk usage and navigate to your ISO file. Hit **Finish**
+We are going to choose New image under disk usage and create qemu file. Hit **Finish**
+
+Go into configure on the new vm and select the proper iso file that you have of course downloaded.
 
 #### How to download a windows 10 iso on a windows computer (Chrome)
 1. Navigate to https://www.microsoft.com/en-us/software-download/windows10
