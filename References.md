@@ -20,3 +20,4 @@
 |    | This will help us ground what we can do with netflow logs in relation to security. |
 |  10| [Log and NetFlow collection and processing](https://www.manageengine.com/log-management/siem/log-netflow-collection-processing.html) |
 |    | Applying the netflow logs to current security logging. 
+| 11 |[initial setup for vyos](https://www.flackbox.com/vyos-router-installation-configuration-tutorial)
