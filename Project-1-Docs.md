@@ -20,9 +20,9 @@ Go into configure on the new vm and select the proper iso file that you have of 
 #### How to download a windows 10 iso on a windows computer (Chrome)
 1. Navigate to https://www.microsoft.com/en-us/software-download/windows10
 2. Go to developer tools 
-3. ************************
+3. ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/network%20conditions%20for%20changing%20chrome%20OS.PNG)
 4. Change the following so that chrome thinks you are on a Mac. this will give you access to download the ISO without using the stupid windows tool. 
-****************
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/chaning%20OS%20verson%20on%20chrome%20part%202.PNG)
 
 ## How to connect GNS3 to the internet
 
@@ -32,10 +32,10 @@ After setting up the vyos firewall we went to all devices selected cloud and are
 
 Hit configure on the Cloud, and in settings on the VMWare gui of GNS3 check to make sure the NAT interface has an IP address in association with an interface on the GNS3 shell.
 
-From the information below we know to use the VMnet8 network for the cloud. 
-
-***************
-*************
+From the information below we know to use the VMnet8 network for the cloud.
+ 
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/gns3%20networking%20mac%20addresses.PNG)
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/gns3%20cloud%20networking%20use%20vmx8.PNG)
 
 Make sure to install image on vyos to keep changes when restarting.
 
