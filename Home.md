@@ -1,3 +1,16 @@
+## General Information
+
+**GNS is very picky and will go into infinite loops that require either app or entire computer restarts to fix.**
+
+# Always
+
+1. Make sure GNS3 VM is booted before selecting a project.
+2. Everything you do requires backend setting and configuration making sure gNS3 has finished doing that before moving on is imperative. 
+3. If it breaks just restart it the infinite loops continue even if you try to exit that part of the application.
+
+
+[Project 1 Docs](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Project-1-Docs)
+
 [Project 1 Idea](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Project-Ideas)
 
 [Topic Decomposition](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Topic-Decomposition)
