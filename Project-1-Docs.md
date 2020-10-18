@@ -15,5 +15,27 @@ Make sure on console type to choose vnc, as this will give the visual output.
 
 We are going to choose New image under disk usage and navigate to your ISO file. Hit **Finish**
 
+#### How to download a windows 10 iso on a windows computer (Chrome)
+1. Navigate to https://www.microsoft.com/en-us/software-download/windows10
+2. Go to developer tools 
+3. ************************
+4. Change the following so that chrome thinks you are on a Mac. this will give you access to download the ISO without using the stupid windows tool. 
+
+## How to connect GNS3 to the internet
+
+After setting up the vyos firewall we went to all devices selected cloud and are going to put the cloud interface on the GNS3 instance, as that is where our other computers live. (I want more RAMMMMMM), 
+
+**Next step is very important** 
+
+Hit configure on the Cloud, and in settings on the VMWare gui of GNS3 check to make sure the NAT interface has an IP address in association with an interface on the GNS3 shell.
+
+From the information below we know to use the VMnet8 network for the cloud. 
+
+***************
+*************
+
+
+
+
 
 
