@@ -37,6 +37,7 @@ From the information below we know to use the VMnet8 network for the cloud.
 ***************
 *************
 
+Make sure to install image on vyos to keep changes when restarting.
 
 **All computers username and pass is the operating system name**
 
