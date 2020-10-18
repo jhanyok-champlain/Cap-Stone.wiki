@@ -20,6 +20,7 @@ We are going to choose New image under disk usage and navigate to your ISO file.
 2. Go to developer tools 
 3. ************************
 4. Change the following so that chrome thinks you are on a Mac. this will give you access to download the ISO without using the stupid windows tool. 
+****************
 
 ## How to connect GNS3 to the internet
 
@@ -35,7 +36,7 @@ From the information below we know to use the VMnet8 network for the cloud.
 *************
 
 
-
+**All computers username and pass is the operating system name**
 
 
 
