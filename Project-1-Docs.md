@@ -39,6 +39,9 @@ From the information below we know to use the VMnet8 network for the cloud.
 
 Make sure to install image on vyos to keep changes when restarting.
 
+Vyos setup canbe found in Jon's sys480 wiki as well as linked in references. 
+https://github.com/jhanyok-champlain/SYS480/wiki/Milestone1
+
 **All computers username and pass is the operating system name**
 
 
