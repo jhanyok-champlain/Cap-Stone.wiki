@@ -39,10 +39,17 @@ From the information below we know to use the VMnet8 network for the cloud.
 
 Make sure to install image on vyos to keep changes when restarting.
 
-Vyos setup canbe found in Jon's sys480 wiki as well as linked in references. 
+Vyos setup can be found in Jon's sys480 wiki as well as linked in references. 
 https://github.com/jhanyok-champlain/SYS480/wiki/Milestone1
 
 **All computers username and pass is the operating system name**
 
-
+###Network configs
+| Network | Interface|  ip addr range | 
+|---|---|---|
+| Cloud  | eth0  |  192.168.2.0/24 |
+| Security Onion |  eth1 |  172.16.1.0/24 |
+|  ubuntu |  eth2 | 172.16.2.0/24  |
+| windows | eth3 |  172.16.3.0/24 |
+| kali | eth4 |  172.16.4.0/24 |
 
