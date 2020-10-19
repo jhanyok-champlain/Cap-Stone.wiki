@@ -47,9 +47,9 @@ https://github.com/jhanyok-champlain/SYS480/wiki/Milestone1
 ### Network configs
 | Network | Interface|  ip addr range | 
 |---|---|---|
-| Cloud  | eth0  |  192.168.2.0/24 |
-| Security Onion |  eth1 |  172.16.1.0/24 |
-|  ubuntu |  eth2 | 172.16.2.0/24  |
-| windows | eth3 |  172.16.3.0/24 |
-| kali | eth4 |  172.16.4.0/24 |
+| Cloud  | eth0  |  184.171.155.0/24 |
+| Security Onion |  eth1 |  172.16.1.100 |
+|  ubuntu |  eth1 | 172.16.1.101  |
+| windows | eth1 |  172.16.1.102 |
+| kali | eth1 |  172.16.1.103 |
 
