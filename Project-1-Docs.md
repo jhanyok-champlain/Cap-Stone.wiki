@@ -44,7 +44,7 @@ https://github.com/jhanyok-champlain/SYS480/wiki/Milestone1
 
 **All computers username and pass is the operating system name**
 
-###Network configs
+### Network configs
 | Network | Interface|  ip addr range | 
 |---|---|---|
 | Cloud  | eth0  |  192.168.2.0/24 |
