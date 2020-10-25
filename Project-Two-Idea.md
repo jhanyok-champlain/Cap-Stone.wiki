@@ -2,4 +2,9 @@ The Idea for project two is too setup our dev environment on a new super micro s
 
 | VM  | Purpose |
 | ----| --------|
-| GNS3 | This will hold multiple workstations and routers that will be used to emulate netflow logs on an internal network. Both going outbound and internal|
+| GNS3 | This will hold multiple workstations and routers that will be used to emulate Netflow logs on an internal network. Both going outbound and internal|
+| 2 X Ubuntu | The Ubuntu VMs will be used for remote access to the GNS3 environment. |
+| SecurityOnion | This will host the ELK stack that will collect logs from syslogs server and use Zeek to capture logs to and form the internal environment. |
+| Syslog Server | This will collect netflow logs from an external edge router as well as an internal vyos VM sitting inside GNS3. |
+
+Th configuration of all these boxes will be our Project 2. 
