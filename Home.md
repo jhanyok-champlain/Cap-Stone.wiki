@@ -1,11 +1,12 @@
-## General Information
+# `General Information`
 
-The end goal for this project will be to create security alerts based on statistical analysis from netflow logs. The netflow logs will be generated from researched cybersecurity incidents and malicious attacks being carried out on a contained network.  
-
+### The end goal for this project will be to create security alerts based on statistical analysis from netflow logs. The netflow logs will be generated from researched cybersecurity incidents and malicious attacks being carried out on a contained network.  
+---
 * [[ Project 2 Ideas ]]
 * [[ Project 2 Concerns and Implications ]]
-
-
-
-[Archive](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Archive)
+---
+* [[ Project 1 Ideas ]]
+* [[ Project 1 Docs ]]
+---
+* [[ Archive ]]
 
