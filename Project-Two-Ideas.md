@@ -14,3 +14,5 @@ The configuration of all these boxes will be our Project 2.
 ---
 Here is the initial network diagram which we will be following as we move our environment to the server.
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/Capstone%20Project%202%20Initial%20Network%20Map.png)
+
+[Project Two Objectives](https://github.com/jhanyok-champlain/Cap-Stone/milestone/2)
