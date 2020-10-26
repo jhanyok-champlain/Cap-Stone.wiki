@@ -6,5 +6,6 @@ The Idea for project two is too setup our dev environment on a new super micro s
 | 2 X Ubuntu | The Ubuntu VMs will be used for remote access to the GNS3 environment. |
 | SecurityOnion | This will host the ELK stack that will collect logs from syslogs server and use Zeek to capture logs to and form the internal environment. |
 | Syslog Server | This will collect netflow logs from an external edge router as well as an internal vyos VM sitting inside GNS3. |
+| Edge Router | This will be responsible for moving traffic between the SuperMicro server and the internet, also generate Netflow logs. 
 
 Th configuration of all these boxes will be our Project 2. 
