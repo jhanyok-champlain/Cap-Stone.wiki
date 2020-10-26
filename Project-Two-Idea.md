@@ -10,4 +10,7 @@ The goal of this part of the project is to get as many Netflow logs as possible 
 | Hosts | [Windows, Kali, Ubuntu, SO, Metasploitable(Maybe)]|
 
 
-Th configuration of all these boxes will be our Project 2. 
+The configuration of all these boxes will be our Project 2. 
+---
+Here is the initial network diagram which we will be following as we move our environment to the server.
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/Capstone%20Project%202%20Initial%20Network%20Map.png)
