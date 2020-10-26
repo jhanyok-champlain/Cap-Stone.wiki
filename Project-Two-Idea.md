@@ -7,5 +7,7 @@ The Idea for project two is too setup our dev environment on a new super micro s
 | SecurityOnion | This will host the ELK stack that will collect logs from syslogs server and use Zeek to capture logs to and form the internal environment. |
 | Syslog Server | This will collect netflow logs from an external edge router as well as an internal vyos VM sitting inside GNS3. |
 | Edge Router | This will be responsible for moving traffic between the SuperMicro server and the internet, also generate Netflow logs. 
+| Hosts | [Windows, Kali, Ubuntu, SO, Metasploitable(Maybe)]|
+
 
 Th configuration of all these boxes will be our Project 2. 
