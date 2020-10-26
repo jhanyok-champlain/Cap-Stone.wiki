@@ -1,4 +1,4 @@
-The Idea for project two is too setup our dev environment on a new super micro server. The goal for this part of the project is to setup Netflow logs in an environment that both Ben and Jon can access remotely. We are going to implement the following machine on an ESXI server.
+The goal of this part of the project is to get as many Netflow logs as possible that way we can begin to learn from them in future milestones/parts. Project two will setup our dev environment on a new super micro server. The goal for this part of the project is to setup Netflow logs in an environment that both Ben and Jon can access remotely. We are going to implement the following machine on an ESXI server.
 
 | VM  | Purpose |
 | ----| --------|
