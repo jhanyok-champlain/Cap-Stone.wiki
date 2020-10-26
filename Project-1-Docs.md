@@ -2,6 +2,14 @@
 
 **GNS3 Breaks if everything is not done in a very specific way that only GNS3 knows.**
 
+# Always
+
+1. Make sure GNS3 VM is booted before selecting a project.
+2. If GNS3 is not booted and continues to not work a computer restart can work. 
+3. Everything you do requires backend setting and configuration making sure GNS3 has finished doing that before moving on is imperative. 
+4. If it breaks just restart it the infinite loops continue even if you try to exit that part of the application.
+
+
 ### How to create a VM template.
 Navigate to Edit>Preferences in GNS3
 
