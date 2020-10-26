@@ -6,12 +6,5 @@ The end goal for this project will be to create security alerts based on statist
 
 [Project 2 Page](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Project-Two-Ideas)
 
-[Archive]
+[Archive](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Archive)
 
-[Project 1 Docs](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Project-1-Docs)
-
-[Project 1 Idea](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Project-Ideas)
-
-[Topic Decomposition](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Topic-Decomposition)
-
-[References](https://github.com/jhanyok-champlain/Cap-Stone/wiki/References)
