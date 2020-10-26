@@ -8,5 +8,7 @@
 * [[ Project 1 Ideas ]]
 * [[ Project 1 Docs ]]
 ---
+* [[ References ]]
+* [[ Topic Decomposition ]]
 * [[ Archive ]]
 
