@@ -9,6 +9,7 @@ This was pretty easy. the edge router comes pre-configured. We changed the WAN a
 
 ### Create ubuntu boxes to remote into on ESXi
 
+
 ### Connect Server to the internet
 this was done automatically by the edge router. The edge router creates an interface and collected a dhcp address from Champlain network. The edge router than gave an internal address to the ESXi server. We configured the network of the ESXi OS through a separate ethernet port on the back of the SuperMicro box. The internal address that any VM connected to the VM network can grab from will be a 192.168.1.0/25 address as dhcp is enabled on that subnet. 
 
@@ -16,7 +17,7 @@ this was done automatically by the edge router. The edge router creates an inter
 Creating the server was easy, we gave it an IP address of 192.168.1.10 which was able to gather syslogs from both the edge router and internal fw-gns3 vyos firewall.
 
 ### Log internal and external netflow logs to syslog server. 
-So we have been working with this both trying to get netflow logs through rsyslogs and using nfdump. Our current path is to create a ubuntu server as nfdump seems to work better on that. This will move our entire logging infrastructure to ubuntu from centos. 
+This is working using nfdump utility on an Ubuntu server. The server is receiving logs over port 2055. This took us awhile so we may go back and try to set it up on Centos. 
 
 ### Install GNS3 VM/ Tranfer our old GNS3 instance (And Configure)
 We had to make a new GNS3 VM. this was given the IP address of 192.168.1.5. We also used the address of 192.168.123.0/24 for the internal GNS3 networking. This was the only way we found to route traffic from the internal GNS3 vyos router to the syslog server. 
