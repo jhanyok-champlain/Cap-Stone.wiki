@@ -16,6 +16,7 @@ this was done automatically by the edge router. The edge router creates an inter
 Creating the server was easy, we gave it an IP address of 192.168.1.10 which was able to gather syslogs from both the edge router and internal fw-gns3 vyos firewall.
 
 ### Log internal and external netflow logs to syslog server. 
+So we have been working with this both trying to get netflow logs through rsyslogs and using nfdump. Our current path is to create a ubuntu server as nfdump seems to work better on that. This will move our entire logging infrastructure to ubuntu from centos. 
 
 ### Install GNS3 VM/ Tranfer our old GNS3 instance (And Configure)
 We had to make a new GNS3 VM. this was given the IP address of 192.168.1.5.
