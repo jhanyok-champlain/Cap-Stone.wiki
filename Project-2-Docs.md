@@ -26,6 +26,6 @@ We had to make a new GNS3 VM. this was given the IP address of 192.168.1.5. We a
 did not have time to get to this. Will do this over thanksgiving break.
 
 ### Referances
-https://yurmagccie.wordpress.com/2016/05/18/centos-netflow-collector/
-https://ixnfo.com/en/installing-nfdump.html
+https://yurmagccie.wordpress.com/2016/05/18/centos-netflow-collector/ \
+https://ixnfo.com/en/installing-nfdump.html \
 https://www.noction.com/blog/configuring-netflow-on-vyos-and-huawei-network-devices
