@@ -23,3 +23,4 @@ This is working using nfdump utility on an Ubuntu server. The server is receivin
 We had to make a new GNS3 VM. this was given the IP address of 192.168.1.5. We also used the address of 192.168.123.0/24 for the internal GNS3 networking. This was the only way we found to route traffic from the internal GNS3 vyos router to the syslog server. 
 
 ### Implement Elastic Stack on ESXi
+did not have time to get to this. Will do this over thanksgiving break.
