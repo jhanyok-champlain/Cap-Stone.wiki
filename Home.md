@@ -5,6 +5,7 @@ The end goal for this project will be to create security alerts based on statist
 ---
 * [[ Abstract ]]
 * [[ Problem and Purpose ]]
+* [[ Netflow Pattern Detection: Capstone Background, Significance, Concerns, and Implications ]]
 ---
 * [[ Project 2 Ideas ]]
 * [[ Project 2 Concerns and Implications ]]
