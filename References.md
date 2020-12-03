@@ -23,3 +23,13 @@
 | 11 |[initial setup for vyos](https://www.flackbox.com/vyos-router-installation-configuration-tutorial) |
 |    | This covers general SOC information |
 | 12 | [SOCWiki](https://en.wikipedia.org/wiki/Information_security_operations_center) |
+|    | Covers cybersecurity information about powerstations |
+| 13 | [Cybersecurity - PowerStation's](https://energycentral.com/c/iu/how-and-why-power-grid-cyberattacks-are-becoming-terrorists-go) |
+|    | Cisa on the energy industry |
+| 14 | [Cisa Energy Sector](https://www.cisa.gov/energy-sector) |
+|    | DHS critical infrastructure. |
+| 15 | [Critical Infrastructure DHS](https://www.dhs.gov/science-and-technology/critical-infrastructure) |
+| 16 | [EIA energy facts](https://www.eia.gov/energyexplained/us-energy-facts/) |
+| 17 | [Threat Against power infrastructure from foreign powers. ](https://foreignpolicy.com/2016/07/31/the-threat-to-americas-electrical-grid-is-much-bigger-than-you-can-possibly-imagine-cyberwar-squirrels-rodents-hackers/) |
+| 18 | [A cyberattack on a Westchester County dam](https://www.newsweek.com/cyber-attack-rye-dam-iran-441940) |
+| 19 | [Cost of Cybersecurity](https://dynasis.com/2019/03/price-security-how-much-cybersecurity-attack-actually-cost/)
