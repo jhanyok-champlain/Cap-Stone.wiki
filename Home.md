@@ -4,7 +4,7 @@ The end goal for this project will be to create security alerts based on statist
 
 ---
 * [[ Reflections Jon ]]
-* [[Reflections Ben ]]
+* [[ Reflections Ben ]]
 
 ---
 * [[ Abstract ]]
