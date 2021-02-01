@@ -1,3 +1,4 @@
 ## Reflections for Ben
 
 ### Week 1
+This week Jon booted up the Ubuntu box and started chrome remote desktop so I could access our server environment from my home in Massachusetts. I will be retuning to Burlington next week, so working together on this will only get easier. We reached out to Adam and Aaron in hopes of snagging some Cisco ISO files. We did manage to get one through Adam, but it is not compatible with GNS3. We will be continuing that hunt throughout the week and speak to Adam further, hopefully ending up with an environment that is configured enough to begin our baseline testing and studies.
