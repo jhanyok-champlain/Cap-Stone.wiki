@@ -3,6 +3,10 @@
 The end goal for this project will be to create security alerts based on statistical analysis from netflow logs. The netflow logs will be generated from researched cybersecurity incidents and malicious attacks being carried out on a contained network.  
 
 ---
+* [[ Reflections Jon ]]
+* [[Reflections Ben ]]
+
+---
 * [[ Abstract ]]
 * [[ Problem and Purpose ]]
 * [[ Netflow Pattern Detection: Capstone Background, Significance, Concerns, and Implications ]]
