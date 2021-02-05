@@ -2,15 +2,19 @@
 ---
 The end goal for this project will be to create security alerts based on statistical analysis from netflow logs. The netflow logs will be generated from researched cybersecurity incidents and malicious attacks being carried out on a contained network.  
 
+# Capstone Sr Project
 ---
 ## Sprint 1
 * [[ Deliverable Statement ]]
 * [[ Objectives - Sprint 1]] 
 
+### Reflections for Spring 2021
 ---
 * [[ Reflections Jon ]]
 * [[ Reflections Ben ]]
 
+
+#Capstone Design
 ---
 * [[ Abstract ]]
 * [[ Problem and Purpose ]]
