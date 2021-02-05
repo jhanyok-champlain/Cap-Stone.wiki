@@ -14,7 +14,7 @@ The end goal for this project will be to create security alerts based on statist
 * [[ Reflections Ben ]]
 
 
-#Capstone Design
+# Capstone Design
 ---
 * [[ Abstract ]]
 * [[ Problem and Purpose ]]
