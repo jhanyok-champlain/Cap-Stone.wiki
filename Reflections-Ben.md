@@ -2,3 +2,6 @@
 
 ### Week 1
 This week Jon booted up the Ubuntu box and started chrome remote desktop so I could access our server environment from my home in Massachusetts. I will be retuning to Burlington next week, so working together on this will only get easier. We reached out to Adam and Aaron in hopes of snagging some Cisco ISO files. We did manage to get one through Adam, but it is not compatible with GNS3. We will be continuing that hunt throughout the week and speak to Adam further, hopefully ending up with an environment that is configured enough to begin our baseline testing and studies.
+
+### Week 2
+Well the ISO files we got from Adam don't seem to be compatible with GNS3. Online states that there are compatible ones, but not the ones we have access to. This was definitely the big issue we encountered this week, as the majority of the routers we wanted to use for our netflow research will not be usable in our current situation. This leaves me and Jon to think that we will need to use other company routers that are compatible with GNS3, or as a last resort, purchase Virl so we can emulate the Cisco proprietary Netflow. I don't really want to spend that much money on something when there are alternatives, so we may end up just working around this and altering some of our future tasks.
