@@ -7,6 +7,7 @@ The end goal for this project will be to create security alerts based on statist
 ## Sprint 1
 * [[ Deliverable Statement ]]
 * [[ Objectives - Sprint 1]] 
+* [[ Resources - Sprint 1]]
 
 ### Reflections for Spring 2021
 ---
