@@ -8,3 +8,5 @@ This week was slow most of it was spent trying to get ISOs for Cisco router into
 
 ### Week 3
 Our third week has gone a lot better we are shifting our focus from GNS3 environment to hardware. We were able to get two more routers from Foster bringing our total up to three differnt routers to work with. We have Netflow coming from the VyOS router and will soon be taking Netflow from the PfSense and Cisco router that we got from Foster. We are also going to use a kali VM on our workstations to hack away at our environment.
+
+We also met with Adam and Devin to discuss our progress and get advice for our project. The hardware should be an easier route moving forward. 
