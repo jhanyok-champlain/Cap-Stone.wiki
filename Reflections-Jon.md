@@ -5,3 +5,6 @@ Week one was a little slow we were getting Netflow to work again and having trou
 
 ### Week 2
 This week was slow most of it was spent trying to get ISOs for Cisco router into GNS3. We may have to do a workaround. The routers that we thought we were going to be able to use were not compatible with GNS3. The alternative that we see as of Friday on week 2 is purchasing Virl although that is $200 dollars and that would be the last resort for getting isos onto the GNS3 instance. We are going to put PfSense ono the GNS3 this weekend. 
+
+### Week 3
+Our third week has gone a lot better we are shifting our focus from GNS3 environment to hardware. We were able to get two more routers from Foster bringing our total up to three differnt routers to work with. We have Netflow coming from the VyOS router and will soon be taking Netflow from the PfSense and Cisco router that we got from Foster. We are also going to use a kali VM on our workstations to hack away at our environment.
