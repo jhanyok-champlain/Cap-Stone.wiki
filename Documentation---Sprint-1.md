@@ -11,19 +11,11 @@ We are going to generate a consistent Netflow from each router. Making note of t
 * The video is 5 minutes in length but we will try to make each as close to 6 minutes exactly as possible. 
 * The only machines running during the test are the elk-server (collecting netflow), and a Kibaana server. 
 * The test will be run on Jon's Desktop computer which will be restart before the test begins so that there  is no chance of background processes running. 
-## Netflow Test 1-1
+## Netflow Test 1
 For the first test we am going to watch a music video for mgmt little dark age on youtube through google chrome. 
 | Router | Timestamp | Video |
 | ------- | ------ | ----- |
 | Edge Router (VyOS) | 17:20-17:26 EST |[Edge Router Test](https://drive.google.com/file/d/1UcueA2wCV5rPV95m1ag66JCEKeSHfqgM/view?usp=sharing) |
-| Netgate (PfSense) | |
-| Cisco | |
-
-## Netflow Test 1-2
-For the second test we will listen to mgmt little dark age on Spotify. 
-| Router | Timestamp |
-| ------- | ------ |
-| Edge Router (VyOS) |    |
 | Netgate (PfSense) | |
 | Cisco | |
 
