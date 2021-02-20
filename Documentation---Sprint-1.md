@@ -15,7 +15,7 @@ We are going to generate a consistent Netflow from each router. Making note of t
 For the first test we am going to watch a music video for mgmt little dark age on youtube through google chrome. 
 | Router | Timestamp | Video |
 | ------- | ------ | ----- |
-| Edge Router (VyOS) | 17:20-17:26 EST |[Edge Router Test](https://drive.google.com/file/d/1UcueA2wCV5rPV95m1ag66JCEKeSHfqgM/view?usp=sharing) |
+| Edge Router (VyOS) | 17:20-17:26 EST 2/20/21 |[Edge Router Test](https://drive.google.com/file/d/1UcueA2wCV5rPV95m1ag66JCEKeSHfqgM/view?usp=sharing) |
 | Netgate (PfSense) | |
 | Cisco | |
 
