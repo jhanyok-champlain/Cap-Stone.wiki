@@ -13,9 +13,9 @@ We are going to generate a consistent Netflow from each router. Making note of t
 * The test will be run on Jon's Desktop computer which will be restart before the test begins so that there  is no chance of background processes running. 
 ## Netflow Test 1-1
 For the first test we am going to watch a music video for mgmt little dark age on youtube through google chrome. 
-| Router | Timestamp |
+| Router | Timestamp | Video |
 | ------- | ------ |
-| Edge Router (VyOS) |    |
+| Edge Router (VyOS) | 17:20-17:26 EST |[Edge Router Test](https://drive.google.com/file/d/1UcueA2wCV5rPV95m1ag66JCEKeSHfqgM/view?usp=sharing) |
 | Netgate (PfSense) | |
 | Cisco | |
 
