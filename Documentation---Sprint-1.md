@@ -32,3 +32,6 @@ This is a new router we are setting up Netflow on. We are installing a package c
 
 **We also tried Netflow generation on the LAN using softflowd through the command line.**
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/softflowd-lan.PNG)
+
+### Cisco 
+We had to get a console cabel and connect the router to a desktop as the labtops we were using were not Windows 10 Pro. We used Putty to connect to the Cisco 1841 router. Resources for this can be found in resources. 
