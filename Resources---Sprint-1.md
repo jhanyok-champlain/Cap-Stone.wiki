@@ -4,3 +4,4 @@
 | Cisco Netflow config      | https://www.youtube.com/watch?v=TZUW5lqzZDc  |
 | cisco netflow cont   | http://www.ruthvictor.com/pdf/Network_Monitoring_NetGain/Whitepaper/Cisco_NetFlow.pdf        |
 | Cisco console input | https://dcloud-cms.cisco.com/help/access_router_cli| 
+| PfSense Netflow | https://www.netvizura.com/blog/pfsense#:~:text=pfSense%20has%20support%20for%20NetFlow,found%2C%20click%20on%20the%20install. |
