@@ -12,3 +12,4 @@
 | ------ | ------ |
 | Softflowd man page | http://manpages.ubuntu.com/manpages/bionic/man8/softflowd.8.html |
 | softflowd not working | https://forum.netgate.com/topic/109362/softflowd-not-generating-flows |
+| softflowd troubleshooting | https://redmine.pfsense.org/issues/10436 |
