@@ -26,3 +26,6 @@ This configuration is pretty standard we used dhcp for our system and followed t
 
 ### PfSense - NetGate
 This is a new router we are setting up Netflow on. We are installing a package called softflowd under package manager. Link found in resources.  The package is installed and configured it appears to be generating Netflow but having trouble sending data to filebeat. 
+
+** Command and results showing Netflow generating on PfSense
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/softflowd.PNG)
