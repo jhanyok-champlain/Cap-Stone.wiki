@@ -25,4 +25,4 @@ Recording
 This configuration is pretty standard we used dhcp for our system and followed the network map laid out in previous documents. This was the router we were originally using before switching to a hardware based research.
 
 ### PfSense - NetGate
-This is a new router we are setting up Netflow on. We are installing a package called softflowd under package manager. Link found in resoruces.  
+This is a new router we are setting up Netflow on. We are installing a package called softflowd under package manager. Link found in resources.  The package is installed and configured it appears to be generating Netflow but having trouble sending data to filebeat. 
