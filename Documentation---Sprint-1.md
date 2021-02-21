@@ -20,3 +20,9 @@ For the first test we am going to watch a music video for mgmt little dark age o
 | Cisco | |
 
 Recording
+
+### VyOs - Edge Router
+This configuration is pretty standard we used dhcp for our system and followed the network map laid out in previous documents. This was the router we were originally using before switching to a hardware based research.
+
+### PfSense - NetGate
+This is a new router we are setting up Netflow on. We are installing a package called softflowd under package manager. Link found in resoruces.  
