@@ -29,3 +29,6 @@ This is a new router we are setting up Netflow on. We are installing a package c
 
 **Command and results showing Netflow generating on PfSense**
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/softflowd.PNG)
+
+**We also tried Netflow generation on the LAN using softflowd through the command line.**
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/softflowd-lan.PNG)
