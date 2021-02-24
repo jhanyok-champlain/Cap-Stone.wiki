@@ -20,3 +20,5 @@
 | COM port on Windows | https://www.google.com/amp/s/windowsreport.com/device-manager-add-com-port/%3famp |
 | connect cisco devices via usb | https://www.prescientsolutions.com/blog/connect-cisco-device-via-usb-cable-using-putty/ |
 | USB console Cisco | https://community.cisco.com/t5/switching/cisco-usb-console-connection/td-p/2279142 |
+| Cisco Routing 1841 | https://community.cisco.com/t5/routing/cisco-1841-not-routing-between-interfaces/td-p/3917214 |
+| Static routes | https://community.cisco.com/t5/other-network-architecture/how-to-create-static-routes-on-a-1841/td-p/537295 |
