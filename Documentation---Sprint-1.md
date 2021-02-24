@@ -3,9 +3,9 @@ This page will host the documentation for the first sprint.
 * [[ GNS3 Documentation ]]
 
 ### Main Documentation
-We are going to generate a consistent Netflow from each router. Making note of the timestamp the Netflow is generated from. 
+We are going to generate a consistent Netflow from each router. 
 
-* Both of the initial tests will have Kibana up on google chrome. 
+* On the VyOS router we will watch a video for 5 minutes. 
 * We will begin and end the test by pinging 8.8.8.8 so that we have a reference for when the test starts and stops. 
 * Additionally we will record the video, this should not generate Netflow. 
 * The video is 5 minutes in length but we will try to make each as close to 6 minutes exactly as possible. 
