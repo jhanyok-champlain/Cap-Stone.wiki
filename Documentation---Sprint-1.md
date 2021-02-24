@@ -35,3 +35,5 @@ This is a new router we are setting up Netflow on. We are installing a package c
 
 ### Cisco 
 We had to get a console cabel and connect the router to a desktop as the labtops we were using were not Windows 10 Pro. We used Putty to connect to the Cisco 1841 router. Resources for this can be found in resources. 
+
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/cisco%20netflow%20stats)
