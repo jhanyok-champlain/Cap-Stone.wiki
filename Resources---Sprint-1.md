@@ -1,4 +1,4 @@
-
+## General Resources
 | Resource      | Referance |
 | ----------- | ----------- |
 | Cisco Netflow config      | https://www.youtube.com/watch?v=TZUW5lqzZDc  |
@@ -14,3 +14,9 @@
 | softflowd not working | https://forum.netgate.com/topic/109362/softflowd-not-generating-flows |
 | softflowd troubleshooting | https://redmine.pfsense.org/issues/10436 |
 
+## Cisco Troubleshooting Resources
+| Resource      | Referance |
+| ------ | ------ |
+| COM port on Windows | https://www.google.com/amp/s/windowsreport.com/device-manager-add-com-port/%3famp |
+| connect cisco devices via usb | https://www.prescientsolutions.com/blog/connect-cisco-device-via-usb-cable-using-putty/ |
+| USB console Cisco | https://community.cisco.com/t5/switching/cisco-usb-console-connection/td-p/2279142 |
