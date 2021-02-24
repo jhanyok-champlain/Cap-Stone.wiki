@@ -36,4 +36,4 @@
 | 20 | [Netflow Splunk](https://splunkbase.splunk.com/app/489/) |
 | 21 | [netflow for ELK](https://www.elastic.co/guide/en/beats/filebeat/7.10/filebeat-module-netflow.html)
 
-* [[Resources Sprint 1]]
+* [[ Resources - Sprint 1]]
