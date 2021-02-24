@@ -22,7 +22,7 @@ For the first test we am going to watch a music video for mgmt little dark age o
 This configuration is pretty standard we used dhcp for our system and followed the network map laid out in previous documents. This was the router we were originally using before switching to a hardware based research.
 
 ### PfSense - NetGate
-This is a new router we are setting up Netflow on. We are installing a package called softflowd under package manager. Link found in resources.  The package is installed and configured it appears to be generating Netflow but having trouble sending data to filebeat. 
+This is a new router we are setting up Netflow on. We are installing a package called softflowd under package manager. Link found in resources.  The package is installed and configured, it is generating Netflow as shows below but cannot send data to our ELK server. 
 
 **Command and results showing Netflow generating on PfSense**
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/softflowd.PNG)
@@ -31,6 +31,6 @@ This is a new router we are setting up Netflow on. We are installing a package c
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/softflowd-lan.PNG)
 
 ### Cisco 
-We had to get a console cabel and connect the router to a desktop as the labtops we were using were not Windows 10 Pro. We used Putty to connect to the Cisco 1841 router. Resources for this can be found in resources. 
+We had to get a console cable and connect the router to a desktop as the laptops we were using were not Windows 10 Pro. We believe this was a requirement to get the console cable to work. We used Putty to connect to the Cisco 1841 router. We configured the router to network traffic among our environment. Then we configured the Cisco router to send data to the ELK Stack. This was not successful but we have resources showing that we generated Netflow on our Cisco router. Resources for this can be found in resources. 
 
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/cisco%20netflow%20stats)
