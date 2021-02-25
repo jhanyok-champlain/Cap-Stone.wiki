@@ -34,7 +34,15 @@ Here is a screenshot of the output of our Cisco netflow collection (on the route
 
 ---
 ### 3) Compare the routers netflow packets.
-
+Much of the netflow we were able to collect on each of the routers we configured was similar. On all three routers, we used Netflow v9. The information we were able to find in each, which is displayed in the screenshots above, our demonstration video, and slideshow, will also be briefly listed below. On all routers, we were able to collect:
+| Netflow Data | Description |
+| ------- | ------ |
+| Source IP | The source IP which the packets were sent from |
+| Destination IP | The destination IP which the packets are going to |
+| Source Port | The source port on said host which the packets were sent from |
+| Destination Port | The destination port which the packets are going to |
+| Protocol Number | The [protocol number](https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml) representing the type of packet |
+| Bytes in packet | The size of the packet in bytes |
 ---
 ### 4) Decide which pieces of data provided by Netflow are most useful for our project.
 
