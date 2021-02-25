@@ -8,11 +8,11 @@
 ---
 
 ### 2) Configure Cisco, PfSense, & Juniper Edge router to collect NetFlow logs. Where possible send to Kibana.
-* ##### VyOs - Edge Router
+##### VyOs - Edge Router
 This configuration is pretty standard. We used DHCP for our system and followed the network map laid out in previous documents. This was the router we were originally using before switching to a hardware based research.
 
 
-* ##### PfSense Netgate SG-1100
+#### PfSense Netgate SG-1100
 This is a new router we are setting up Netflow on. We are installing a package called softflowd under package manager. Link found in resources.  The package is installed and configured, it is generating Netflow as shows below but cannot send data to our ELK server. 
 
 **Command and results showing Netflow generating on PfSense using softflowd on the WAN interface**
@@ -21,16 +21,17 @@ This is a new router we are setting up Netflow on. We are installing a package c
 **We also generated and collected Netflow logs on the LAN using softflowd through the command line.**
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/softflowd-lan.PNG)
 
----
-### Cisco 1841 router
----
+#### Cisco 1841 router
+
 We had to get a console cable and connect the router to a desktop as the laptops we were using were not Windows 10 Pro. We believe this was a requirement to get the console cable to work. We used Putty to connect to the Cisco 1841 router over a serial connection. We configured the router so fe0/0 was DHCP and fe0/1 had a static address for our LAN. We also created a DHCP pool on the router so our LAN hosts that were using DHCP (ESXi box) were able to grab an address. With this working, we then configured the Cisco router to collect NetFlow logs. Once this configuration was set, we pointed the NetFlow datagrams to send towards our ELK Stack. Unfortunately, this was not successful and ingestion of these logs was unsuccessful. However, we have resources showing that we generated Netflow on our Cisco router. All resources we used for this can be found [here.](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Resources---Sprint-1). 
 
 Here is a screenshot of the output of our Cisco netflow collection (on the router itself)
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/cisco%20netflow%20stats)
 
+---
+### 3) Compare the routers netflow packets.
 
-3) Compare the routers netflow packets.
+
 4) Decide which pieces of data provided by Netflow are most useful for our project.
 5) Record video about prior GNS3 and where we left it.
 * [[ GNS3 Documentation ]]
