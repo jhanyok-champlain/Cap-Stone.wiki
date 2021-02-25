@@ -1,4 +1,4 @@
-# This page will host the documentation for the first sprint. 
+### This page will host the documentation for Sprint 1.
 
 ---
 ### Task Write Ups
@@ -6,6 +6,7 @@
 ### 1) Get hardware from Foster.
 
 After speaking with Adam and Devin, we decided to use hardware for our NetFlow tests. We grabbed a Cisco 1841 router, NetGate PfSense router, and Juniper Edge router from Foster hall. We took this route because the issues we were running into with GNS3 had been taking our attention away from the initial purpose of our project. Re-gearing with the hardware, we worked together to research how to collect netflow on each router we have borrowed.
+
 ---
 
 ### 2) Configure Cisco, PfSense, & Juniper Edge router to collect NetFlow logs. Where possible send to Kibana.
@@ -32,12 +33,16 @@ Here is a screenshot of the output of our Cisco netflow collection (on the route
 ---
 ### 3) Compare the routers netflow packets.
 
+---
+### 4) Decide which pieces of data provided by Netflow are most useful for our project.
 
-4) Decide which pieces of data provided by Netflow are most useful for our project.
-5) Record video about prior GNS3 and where we left it.
-* [[ GNS3 Documentation ]]
+---
+### 5) Record video about prior GNS3 and where we left it.
+[[ GNS3 Documentation ]]
 
-6) Establish a baseline of Netflow traffic in our ELK stack with Filebeat NetFlow module.
+---
+### 6) Establish a baseline of Netflow traffic in our ELK stack with Filebeat NetFlow module.
+
 We are going to generate a consistent Netflow from each router. 
 
 * On the VyOS router we will watch a video for 5 minutes. 
