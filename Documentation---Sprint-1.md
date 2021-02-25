@@ -13,8 +13,8 @@ After speaking with Adam and Devin, we decided to use hardware for our NetFlow t
 
 ### 2) Configure Cisco, PfSense, & Juniper Edge router to collect NetFlow logs. Where possible send to Kibana.
 ##### VyOs - Edge Router
-This configuration is pretty standard. We used DHCP for our system and followed the network map laid out in previous documents. This was the router we were originally using before switching to a hardware based research.
-
+This configuration is pretty standard. We used DHCP for our system and followed the network map laid out [here](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/net%20diagram.PNG). This was the router we have been using since last semester. We have the sampling rate set 1:1 so we pick up all netflow available, and we have it pointing to our netflow collector which then sends the information to filebeat on our ELK stack. The exact configuration of this router can be seen below. \
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/vyos%20config)
 
 #### PfSense Netgate SG-1100
 This is a new router we are setting up Netflow on. We are installing a package called softflowd under package manager. Link found in resources.  The package is installed and configured, it is generating Netflow as shows below but cannot send data to our ELK server. 
