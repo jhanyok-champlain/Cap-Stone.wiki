@@ -38,6 +38,7 @@ Here is a screenshot of the output of our Cisco netflow collection (on the route
 
 ---
 ### 5) Record video about prior GNS3 and where we left it.
+GNS3 seems to be a powerful piece of tech. For our use case, we felt it was taking our attention away from the purpose of this Capstone project. We continuously ran into inconsistencies with network connectivity, the exporting of netflow, and the booting of the virtual machines. Part of the issue we were running into was we could not ping any hosts inside the GNS3 box due to either NAT or some other virtual bridge which we were having difficulty understanding, making our overall goal of tracking netflow in both directions and understanding what it may look like normally quite difficult. Below is linked the GNS3 documentation along with a short demonstration video of where we left the tool before we reoriented our focus towards hardware.
 [[ GNS3 Documentation ]]
 
 ---
@@ -56,6 +57,8 @@ Test Overview
 * The video is 5 minutes in length but we will try to make each as close to 6 minutes exactly as possible. 
 * The only machines running during the test are the elk-server (collecting netflow), and a Kibana server. 
 * The test will be run on Jon's Desktop computer which will be restart before the test begins so that there  is no chance of background processes running. 
+
+After this test was complete and we continued to collect Netflow within our ELK stack, we realized there would be a LOT more data that our simple test could generate. From then on, we let our baseline naturally form by using our computers as we would normally and letting a large amount of Netflow data be collected. Within the ELK stack filebeat module, there is an abundance of information and statistics that are presented in different dashboards which we can use for analysis. In our slideshow, which you can find [here](https://docs.google.com/presentation/d/1qMVNqrjGzXPFrxYpul674qWu6eKdjS42BbQOdV3KKmU/edit?usp=sharing), we show the tip of the iceburg when it comes to the data we have been able to collect. This includes the baseline of our web traffic (websites, domains, protocols, ips, services, and more) which we will be able to observe the differences in once we begin our different malicious tests against the host or the network as a whole.
 
 
 
