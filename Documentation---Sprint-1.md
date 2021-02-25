@@ -1,6 +1,6 @@
 ### This page will host the documentation for Sprint 1.
-**Our video recording for our sprint overview, met and unmet objectives, and hands on demonstration can be found [here](https://drive.google.com/file/d/1lAGfNQD9qLDc2m9BH94Ci4AsyiUfUgsD/view?usp=sharing)**
-
+**Our video recording for our sprint overview, met and unmet objectives, and hands on demonstration can be found [here](https://drive.google.com/file/d/1lAGfNQD9qLDc2m9BH94Ci4AsyiUfUgsD/view?usp=sharing)** \
+**All resources / links used in this Sprint can be found [here](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Resources---Sprint-1)**
 
 ---
 ### Task Write Ups
