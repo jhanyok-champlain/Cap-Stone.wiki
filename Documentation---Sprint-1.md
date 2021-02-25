@@ -1,4 +1,6 @@
 ### This page will host the documentation for Sprint 1.
+**Our video recording for our sprint overview, met and unmet objectives, and hands on demonstration can be found [here](https://drive.google.com/file/d/1lAGfNQD9qLDc2m9BH94Ci4AsyiUfUgsD/view?usp=sharing)**
+
 
 ---
 ### Task Write Ups
