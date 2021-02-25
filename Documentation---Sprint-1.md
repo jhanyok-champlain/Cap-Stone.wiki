@@ -24,8 +24,9 @@ This is a new router we are setting up Netflow on. We are installing a package c
 ---
 ### Cisco 
 ---
-We had to get a console cable and connect the router to a desktop as the laptops we were using were not Windows 10 Pro. We believe this was a requirement to get the console cable to work. We used Putty to connect to the Cisco 1841 router over a serial connection. We configured the router so fe0/0 was DHCP and fe0/1 had a static address for our LAN. We also created a DHCP pool on the router so our LAN hosts that were using DHCP (ESXi box) were able to grab an address. With this working, we then configured the Cisco router to collect NetFlow logs. Once this configuration was set, we pointed the NetFlow datagrams to send towards our ELK Stack. Unfortunately, this was not successful and ingestion of these logs was unsuccessful. However, we have resources showing that we generated Netflow on our Cisco router. Resources for this can be found in [resources.](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Resources---Sprint-1). 
+We had to get a console cable and connect the router to a desktop as the laptops we were using were not Windows 10 Pro. We believe this was a requirement to get the console cable to work. We used Putty to connect to the Cisco 1841 router over a serial connection. We configured the router so fe0/0 was DHCP and fe0/1 had a static address for our LAN. We also created a DHCP pool on the router so our LAN hosts that were using DHCP (ESXi box) were able to grab an address. With this working, we then configured the Cisco router to collect NetFlow logs. Once this configuration was set, we pointed the NetFlow datagrams to send towards our ELK Stack. Unfortunately, this was not successful and ingestion of these logs was unsuccessful. However, we have resources showing that we generated Netflow on our Cisco router. All resources we used for this can be found [here.](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Resources---Sprint-1). 
 
+Here is a screenshot of the output of our Cisco netflow collection (on the router itself)
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/cisco%20netflow%20stats)
 
 
