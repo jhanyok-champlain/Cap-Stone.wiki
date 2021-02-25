@@ -7,7 +7,7 @@
 ---
 ### 1) Get hardware from Foster.
 
-After speaking with Adam and Devin, we decided to use hardware for our NetFlow tests. We grabbed a Cisco 1841 router, NetGate PfSense router, and Juniper Edge router from Foster hall. We took this route because the issues we were running into with GNS3 had been taking our attention away from the initial purpose of our project. Re-gearing with the hardware, we worked together to research how to collect netflow on each router we have borrowed.
+After speaking with Adam and Devin, we decided to use hardware for our NetFlow tests. We grabbed a Cisco 1841 router, NetGate PfSense router, and Juniper Edge router from Foster hall. We took this route because the issues we were running into with GNS3 had been taking our attention away from the initial purpose of our project. Re-gearing with the hardware, we worked together to research how to collect NetFlow on each router we have borrowed. A video about GNS3 and where we left it can be found in #5 of this document. 
 
 ---
 
