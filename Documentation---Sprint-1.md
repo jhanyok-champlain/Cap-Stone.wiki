@@ -43,8 +43,14 @@ Much of the netflow we were able to collect on each of the routers we configured
 | Destination Port | The destination port which the packets are going to |
 | Protocol Number | The [protocol number](https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml) representing the type of packet |
 | Bytes in packet | The size of the packet in bytes |
+
 ---
 ### 4) Decide which pieces of data provided by Netflow are most useful for our project.
+For our project, we think some of the most important information we will be paying close attention to moving forward are the destination ports, byte size of packets, frequency of transmission, and geolocation.
+* Destination ports are important to pay attention to for things like SSH connections or connections to other services we may have running. Many destination ports are not ephemeral, therefor analyzing the port may help us figure out what service something is attempting to connect to.
+* Byte size in packets is very important as well. So far in our analysis, we were able to come to the conclusion that certain packets are generally quite similar in size. For example, in our tests we've observed that a TCP packet for an SSH connection will have a size varying between 2.2 and 2.4 KB. Once we begin our malicious tests and want to set up a reverse TCP shell on some port other than 22, searching for packets with a byte size within that range may be one method of detection for that specific attack.
+* Frequency of transmission is definitely something we want to keep track of, as any sudden spike or dip will be an anomaly in our logging server. This can come in handy if we complete some sort of DOS attack in later sprints.
+* Geolocation is something that has been pretty neat to analyze in the ELK stack. If we want to test some sort of remote connections using a VPN service and make our connection appear as if we are located in China or Russia or somewhere else on the globe, the Geolocation heat map will be a useful tool to point this out. 
 
 ---
 ### 5) Record video about prior GNS3 and where we left it.
