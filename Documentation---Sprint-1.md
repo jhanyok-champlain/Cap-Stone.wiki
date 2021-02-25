@@ -75,6 +75,7 @@ Test Overview
 * The test will be run on Jon's Desktop computer which will be restart before the test begins so that there  is no chance of background processes running. 
 
 After this test was complete and we continued to collect Netflow within our ELK stack, we realized there would be a LOT more data that our simple test could generate. From then on, we let our baseline naturally form by using our computers as we would normally and letting a large amount of Netflow data be collected. Within the ELK stack filebeat module, there is an abundance of information and statistics that are presented in different dashboards which we can use for analysis. In our slideshow, which you can find [here](https://docs.google.com/presentation/d/1qMVNqrjGzXPFrxYpul674qWu6eKdjS42BbQOdV3KKmU/edit?usp=sharing), we show the tip of the iceburg when it comes to the data we have been able to collect. This includes the baseline of our web traffic (websites, domains, protocols, ips, services, and more) which we will be able to observe the differences in once we begin our different malicious tests against the host or the network as a whole.
+
 ---
 
 
