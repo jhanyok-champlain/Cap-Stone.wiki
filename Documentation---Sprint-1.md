@@ -43,8 +43,13 @@ Here is a screenshot of the output of our Cisco netflow collection (on the route
 ---
 ### 6) Establish a baseline of Netflow traffic in our ELK stack with Filebeat NetFlow module.
 
-We are going to generate a consistent Netflow from each router. 
+For an initial test of NetFlow collection and sampling, we did a predefined test on Jon's workstation. He recorded a video demonstrating this test and explaining the idea behind it.
 
+| Router | Timestamp | Video |
+| ------- | ------ | ----- |
+| Edge Router (VyOS) | 17:20-17:26 EST 2/20/21 |[Edge Router Test](https://drive.google.com/file/d/1UcueA2wCV5rPV95m1ag66JCEKeSHfqgM/view?usp=sharing) |
+
+Test Overview
 * On the VyOS router we will watch a video for 5 minutes. 
 * We will begin and end the test by pinging 8.8.8.8 so that we have a reference for when the test starts and stops. 
 * Additionally we will record the video, this should not generate Netflow. 
@@ -52,10 +57,5 @@ We are going to generate a consistent Netflow from each router.
 * The only machines running during the test are the elk-server (collecting netflow), and a Kibana server. 
 * The test will be run on Jon's Desktop computer which will be restart before the test begins so that there  is no chance of background processes running. 
 
-## Netflow Test 1
-For the first test we am going to watch a music video for mgmt little dark age on youtube through google chrome. 
-| Router | Timestamp | Video |
-| ------- | ------ | ----- |
-| Edge Router (VyOS) | 17:20-17:26 EST 2/20/21 |[Edge Router Test](https://drive.google.com/file/d/1UcueA2wCV5rPV95m1ag66JCEKeSHfqgM/view?usp=sharing) |
 
 
