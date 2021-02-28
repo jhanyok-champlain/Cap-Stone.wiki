@@ -13,3 +13,6 @@ We also met with Adam and Devin to discuss our progress and get advice for our p
 
 ### Week 4
 This week has been slower with my work picking up as I am doing training for a Job upon graduation. We have gotten a cisco and pfsense router from foster. We have not gotten the protectli box as of the 2/20 weekend. We will get that next week or possible 2/21. We have started generating Netflow in a very specific way. For our test we are watching a youtube video for 5 minutes. We will do this for all of the routers as an initial test. We have good documentation for what we are doing and will log the timestamps that we run each test at. 
+
+### Week 5 
+Overall Week 5 went very well. We were able to get Netflow into our ELK stack for the VyOS router. We then were able to analyze the Netflow we were seeing and start to get some ideas related to how to continue with the project. We setup a PfSense router and a Cisco router and were able to generate netflow from each of them but not able to send the data to ELK. This should not be a problem moving forward as we are getting plenty of good information from the VyOS router. 
