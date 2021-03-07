@@ -22,7 +22,7 @@ I went up to Foster on Saturday to grab the device that Devin left for us inside
 We strengthened our skills involving the initial setup of physical hardware. We learned how to send netflow to our ELK stack on routers other than VYOS.
 
 **Thoughts/ideas that may impact the next week of work on your Capstone** \
-Hopefully we can gain access to Foster to grab this final piece of hardware. Other than that, I think we may want to generate a wider variety of traffic for netflow to add some diversification to our logs, such as setting up a VPN or using some PBX software to generate some VOIP traffic. These are not set in stone and aren't necessary, but it could be a nice addition if we get the time.\
+Hopefully we can gain access to Foster to grab this final piece of hardware. Other than that, I think we may want to generate a wider variety of traffic for netflow to add some diversification to our logs, such as setting up a VPN or using some PBX software to generate some VOIP traffic. These are not set in stone and aren't necessary, but it could be a nice addition if we get the time.
 
 ## Week 5
 **Summary of accomplishments, tasks worked on, tasks completed** \
