@@ -36,3 +36,16 @@ Setting up netflow on multiple different routers. Learned a lot about the nitty 
 
 **Thoughts/ideas that may impact the next week of work on your Capstone** \
 None currently. Next week we start our next Sprint!
+
+## Week 6
+**Summary of accomplishments, tasks worked on, tasks completed** \
+We set up a Metasploitable box on our server environment. We had to mess with the netflow configuration on our VYOS router relating to dNAT and aggregate egress traffic to be able to pick up the specific source IP addresses. We also needed to convert the metasploitable.vmdk into a vSphere ESXi friendly format. Initially it did not want to boot up because it was a metasploitable VM for VMWare Workstation and not ESXi. Once this was set up we wrote a bash script which curl and pings a list of different hosts from the metasploitable box and set it as a scheduled task using CRON to run every 5 minutes. We may add some wget functionality and ssh functionality within that script as well later on to add more diversity to our traffic.
+
+**Issues encountered and how you addressed them** \
+We ran into a few different issues along the way. The first issue was not getting our Metasploitable box to boot up. We solved this by converting the metasploitable.vmdk file into one which was formatted for vSphere ESXi. Once that was working, we ran into an issue with outdated apt repositories and files. Since Metasploitable is such an old version of Ubuntu (8) it is no longer supported for apt-get update. Due to this, we were unable to install docker on it which we wanted to use for a netflow generation script initially, and we also were unable to update some other things like cron. We were able to figure out how to use cron on that version of ubuntu using some different commands that worked with the version that was already installed. As for the traffic generation script, we opted for our own that we wrote which we can just run whenever and docker does not need to be on the system.
+
+**Skills acquired or strengthened and lessons learned** \
+It is hard to update files on a system which is so old that is meant to be vulnerable. I learned more about how to create CRON jobs and scheduled tasks within linux which was cool. 
+
+**Thoughts/ideas that may impact the next week of work on your Capstone** \
+We may work more on our script to add some other layers of network traffic. Other than that we are doing well so far.
