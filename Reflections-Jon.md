@@ -16,3 +16,6 @@ This week has been slower with my work picking up as I am doing training for a J
 
 ### Week 5 
 Overall Week 5 went very well. We were able to get Netflow into our ELK stack for the VyOS router. We then were able to analyze the Netflow we were seeing and start to get some ideas related to how to continue with the project. We setup a PfSense router and a Cisco router and were able to generate netflow from each of them but not able to send the data to ELK. This should not be a problem moving forward as we are getting plenty of good information from the VyOS router. 
+
+### Week 6
+Week 6 went well. Ben and I setup a Metasploitable VM on the ESXi server. We were able to look into the Netflow logs coming to and from the metasploitable box. We are using the VyOS router for the remainder of the capstone. We are having some trouble getting the correct ip addresses to show up, we belive there is a NAT issue when the VyOS router is sending NF to the NF collector. 
