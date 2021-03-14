@@ -19,3 +19,6 @@ Overall Week 5 went very well. We were able to get Netflow into our ELK stack fo
 
 ### Week 6
 Week 6 went well. Ben and I setup a Metasploitable VM on the ESXi server. We were able to look into the Netflow logs coming to and from the metasploitable box. We are using the VyOS router for the remainder of the capstone. We are having some trouble getting the correct ip addresses to show up, we belive there is a NAT issue when the VyOS router is sending NF to the NF collector. 
+
+### Week 7
+This week has been slower. I have had a lot of work responsibilities and test to take for certifications. For this project we have been working toward getting Ben setup with his VPN on the Metasploitable box. This has proven difficult as Metasploitable is very old and is no longer supported by the ubuntu libraries. This mean we cannot simple sudo apt-get install. If we want to install something we have to put it on another ubuntu box and wget the package from a separate source. We have been discussing possible attacks to carry out. So far we will be doing some attacks related to shells. The DDoS and the ones laid out in our Project section. 
