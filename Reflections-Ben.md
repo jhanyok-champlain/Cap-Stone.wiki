@@ -49,3 +49,16 @@ It is hard to update files on a system which is so old that is meant to be vulne
 
 **Thoughts/ideas that may impact the next week of work on your Capstone** \
 We may work more on our script to add some other layers of network traffic. Other than that we are doing well so far.
+
+## Week 7
+**Summary of accomplishments, tasks worked on, tasks completed** \
+This week I haven't accomplished too much on paper. Jon and I have both been quite busy with other things so this was slightly on the back burner. I worked on setting up further P2P VPNs using Zerotier so I can now directly access other boxes on the server. We still are working on getting that on the metasploitable box, but due to the outdated fork of linux it seems most things are quite difficult to install on it. When looking at the information in our ELK stack Netflow module, it is pretty clear what is going on most of the time with hosts involved and how often they're talking with external addresses and what not, but we have a configuration in our NetFlow exporter which seems to be making the IP addressing difficult to differentiate in some cases.
+
+**Issues encountered and how you addressed them** \
+The only issue we ran into isn't really a huge one, more of an inconvenience when searching our data. The IP addresses being recorded by our Netflow Collector in ELK is categorizing all Source IP addresses as our Default Gateway and not the addresses they are coming from. We are still able to find the true source addresses when looking at the details of each netflow packet, but it doesn't recognize this as a source address. I believe this has something to do with our Netflow configuration on our VYOS edge router, and we have changed it a couple of times now. The last change we added a different setting which we had previously not used and that made the addresses visible, but did not categorize them properly.
+
+**Skills acquired or strengthened and lessons learned** \
+Nothing to write home about this week. Simple research and troubleshooting.
+
+**Thoughts/ideas that may impact the next week of work on your Capstone** \
+We have to take it off the backburner soon to accomplish what we've got planned.
