@@ -5,13 +5,13 @@ The end goal for this project will be to create security alerts based on statist
 # Capstone Sr Project
 ---
 ## Sprint 1
-* [[ Deliverable Statement ]]
+* [[ Deliverable Statement - Sprint 1 ]]
 * [[ Objectives - Sprint 1]] 
 * [[ Resources - Sprint 1]]
 * [[ Documentation - Sprint 1]]
 
 ## Sprint 2
-* [[ Deliverable Statement ]]
+* [[ Deliverable Statement - Sprint 2 ]]
 * [[ Objectives - Sprint 2 ]]
 
 ### Reflections for Spring 2021
