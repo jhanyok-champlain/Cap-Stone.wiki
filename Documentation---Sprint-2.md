@@ -22,4 +22,4 @@ Once running this configuration against the target machine we received the follo
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20scan%20seccess.PNG) \
 Within the Kibana search engine we can see a spike in ssh traffic on port 22. If in a production environment we change the ssh port used to connect to the target/production server then we would search for that port instead. Below is the chart showing a spike in ssh traffic and an example of one of the ssh packets. \
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20kibana%20chart.PNG)\
-https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20kibana%20data.PNG\
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20kibana%20data.PNG)\
