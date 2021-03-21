@@ -12,4 +12,14 @@ We have successfully installed a Metasploit able VM on the ESXi server which wil
 ### 2) Backdoor (FTP)
 
 ### 3) Brute Force Attack
-For the brute force attack we used a auxiliary scanner on Metasploitable to find the password assocated with the msfadmin account, the auxilary scanner can be found [here](https://www.offensive-security.com/metasploit-unleashed/scanner-ssh-auxiliary-modules/). This account could have been found during recon of the OS or a number of other ways such as from a cat of the passwd file when executing the FTP backdoor. 
+For the brute force attack we used an ssh auxiliary scanner on Metasploitable to find the password associated with the msfadmin account, the auxiliary scanner can be found [here](https://www.offensive-security.com/metasploit-unleashed/scanner-ssh-auxiliary-modules/). This account could have been found during recon of the OS or a number of other ways such as from a cat of the passwd file when executing the FTP backdoor. 
+
+When executing the brute force attack we used the following configurations for the Metasploit auxiliary scanner. 
+
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20au%20scan%201.PNG)\
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20au%20scan%202.PNG)\
+Once running this configuration against the target machine we received the following password. ie, it was a successful brute force. \
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20scan%20seccess.PNG) \
+Within the Kibana search engine we can see a spike in ssh traffic on port 22. If in a production environment we change the ssh port used to connect to the target/production server then we would search for that port instead. Below is the chart showing a spike in ssh traffic and an example of one of the ssh packets. \
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20kibana%20chart.PNG)\
+https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20kibana%20data.PNG\
