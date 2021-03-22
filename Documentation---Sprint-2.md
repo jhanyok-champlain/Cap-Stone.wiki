@@ -56,10 +56,12 @@ Here is a screenshot of the influx of netflow logs from our DoS attack \
 **Outcome:** A successful (too successful) DoS against ourselves and the target. Logged into ELK nicely and was quite noticable. 
 
 ### 5) Remote Code Execution (Webshell)
-For our remote code execution attack we decided to put a simple webshell on our metasploitable box. With this on here, we ran cat /etc/passwd from our attacking kali linux box and was able to view the contents of the file within the browser.
+For our remote code execution attack we decided to put a simple PHP webshell on our metasploitable box within the apache home directory (/var/www/html). With this on here, we ran cat /etc/passwd from our attacking kali linux box and was able to view the contents of the file on the remote machine with a curl request.
 
-This is a picture of the webshell which we used
+This is a picture of the contents of the PHP webshell which we used
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/shell.JPG)
 
 This is a picture of the webshell attack working
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/remote%20code%20execution.PNG)
 
 This is a picture of the activity being logged
