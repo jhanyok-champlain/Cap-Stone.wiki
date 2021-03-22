@@ -11,7 +11,10 @@ We ran into some problems with capturing source and destination addresses from o
 We have successfully installed a Metasploit able VM on the ESXi server which will be used as a testing machine to hack throughout the capstone project. This took a little bit of difficulty as the Metasploitable OVA file online is designed to be integrated with a server that has either vSphere of VMware workstation. The hard disk associated with he Metasploitable box was not compatible with the ESXi server. We changed the format of said disk using the 'vmkfstools' command on the ESXi server. the resource we used can be found [here](https://vsaiyan.wordpress.com/2017/11/19/solved-failed-to-open-disk-scsi00-unsupported-and-or-invalid-disk-type-7/), also linked in resources. 
 
 ### 2) Backdoor (FTP)
-For the backdoor attack we used a combination of an FTP vulnerability and a netcat listener hosted on a boot script. The FTP exploit is a backdoor in itself but we wanted to create a more permanent backdoor as well as something that is found in the wild more.
+For the backdoor attack we used a combination of an FTP vulnerability and a netcat listener hosted on a boot script (apache boot script). The FTP exploit is a backdoor in itself but we wanted to create a more permanent backdoor as well as something that is found in the wild more. Below is the configuration used to exploit the ftp service on the target server. Followed by the successful exploit.\
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/ftp%20backdoor%20options.PNG)\
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/ftp%20exploit%201.PNG)
+
 
 ### 3) Brute Force Attack
 For the brute force attack we used an ssh auxiliary scanner on Metasploitable to find the password associated with the msfadmin account, the auxiliary scanner can be found [here](https://www.offensive-security.com/metasploit-unleashed/scanner-ssh-auxiliary-modules/). This account could have been found during recon of the OS or a number of other ways such as from a cat of the passwd file when executing the FTP backdoor. 
