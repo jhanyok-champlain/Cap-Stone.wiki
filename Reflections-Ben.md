@@ -62,3 +62,16 @@ Nothing to write home about this week. Simple research and troubleshooting.
 
 **Thoughts/ideas that may impact the next week of work on your Capstone** \
 We have to take it off the backburner soon to accomplish what we've got planned.
+
+## Week 8
+**Summary of accomplishments, tasks worked on, tasks completed** \
+Finished our sprint 2 tasks. We did the different attacks and observed how our environment changed and what statistics changed after each attack was complete. We updated our github and recorded our demo video
+
+**Issues encountered and how you addressed them** \
+Networking was tricky when trying to do our attack within the LAN because netflow logging wasn't working well. We ended up installing metasploitable on my desktop which had a public IP address and used that as the target so it was going over the interface therefore being logged by netflow.
+
+**Skills acquired or strengthened and lessons learned** \
+Brushed up on my ethical hacking skills with doing these different hacks.
+
+**Thoughts/ideas that may impact the next week of work on your Capstone** \
+None currently.
