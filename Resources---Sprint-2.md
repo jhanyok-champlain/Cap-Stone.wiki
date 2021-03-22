@@ -6,3 +6,4 @@
 | VyOS flow-accounting resource | https://docs.vyos.io/en/latest/configuration/system/flow-accounting.html |
 | ssh auxiliary | https://www.offensive-security.com/metasploit-unleashed/scanner-ssh-auxiliary-modules/ |
 | ftp backdoor exploit | https://www.rapid7.com/db/modules/exploit/unix/ftp/vsftpd_234_backdoor/ |
+| netcat backdoor | https://www.offensive-security.com/metasploit-unleashed/persistent-netcat-backdoor/ |
