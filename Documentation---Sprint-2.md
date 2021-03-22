@@ -13,7 +13,13 @@ We have successfully installed a Metasploit able VM on the ESXi server which wil
 ### 2) Backdoor (FTP)
 For the backdoor attack we used a combination of an FTP vulnerability and a netcat listener hosted on a boot script (apache boot script). The FTP exploit is a backdoor in itself but we wanted to create a more permanent backdoor as well as something that is found in the wild more. Below is the configuration used to exploit the ftp service on the target server. Followed by the successful exploit.\
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/ftp%20backdoor%20options.PNG)\
-![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/ftp%20exploit%201.PNG)
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/ftp%20exploit%201.PNG)\
+Next is the Kibana Flow file showing the ftp connection. \
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ftp%20kibana%20info.PNG).
+
+Once the ftp connection has been made an attacker could set up a Netcat listener on the target machine. In this example we ran the following command on the target machine, this could be added to a boot script such as apache. Following settup up the listener we connected to the target machine from the kali attack machine. \
+#FRETZ INSERT THE NETCAT LISTENER IMAGE HERE
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/netcat%20exploit.PNG)
 
 
 ### 3) Brute Force Attack
