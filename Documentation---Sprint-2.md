@@ -23,6 +23,9 @@ Once the ftp connection has been made an attacker could set up a Netcat listener
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/cap2.3.JPG)\
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/netcat%20exploit.PNG)
 
+Here is an image of the log in ELK showing the netcat listener
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/backdoor.JPG)
+
 **Outcome:**
 Successful ftp backdoor connection then execution of netcat listener on port 6969 and the recorded logs of this occurring within ELK
 
