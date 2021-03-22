@@ -23,7 +23,7 @@ Once the ftp connection has been made an attacker could set up a Netcat listener
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/cap2.3.JPG)\
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/netcat%20exploit.PNG)
 
-Here is an image of the log in ELK showing the netcat listener
+Here is an image of the log in ELK showing the netcat listener. We used an obscure port as well as the packet sizes being similar to that of ssh. Additionally we notice that the event duration time was longer than normal request such as pings and http packets which have a very short duration time. 
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/backdoor.JPG)
 
 **Outcome:**
