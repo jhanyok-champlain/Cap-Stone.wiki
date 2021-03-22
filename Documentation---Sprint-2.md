@@ -64,4 +64,7 @@ This is a picture of the contents of the PHP webshell which we used
 This is a picture of the webshell attack working
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/remote%20code%20execution.PNG)
 
-This is a picture of the activity being logged
+This is a picture of the activity being logged. 
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/webshell%20kibana.PNG)\
+
+**Outcome:** We were able to sucesfully run a remote code execution using a php web shell on a apache server. From what we collected this type of attack would be extremely difficult to spot using Netflow logs as http packets come in a wide range of sizes. 
