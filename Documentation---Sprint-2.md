@@ -1,7 +1,8 @@
 --- 
 ### General Troubleshooting
 ---
-We ran into some problems with capturing source and destination addresses from our metasploitablke server and our attack server. The problem being the source and/or destination showing up as the default gateway for traffic between our attack and metasploitable servers. The solution was resided in the VyOS flow-accounting configuration files which can be found below. 
+We ran into some problems with capturing source and destination addresses from our metasploitablke server and our attack server. The problem being the source and/or destination showing up as the default gateway for traffic between our attack and metasploitable servers. The solution was resided in the VyOS flow-accounting configuration files which can be found below. We had to adjust the listening interface to use the virtual switch on the VyOS router.\
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/flow%20accounting%202%20vyos%20router.PNG) 
 
 ---
 ### Task Write Ups
