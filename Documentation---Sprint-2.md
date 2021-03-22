@@ -27,4 +27,13 @@ Once running this configuration against the target machine we received the follo
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20scan%20seccess.PNG) \
 Within the Kibana search engine we can see a spike in ssh traffic on port 22. If in a production environment we change the ssh port used to connect to the target/production server then we would search for that port instead. Below is the chart showing a spike in ssh traffic and an example of one of the ssh packets. \
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20kibana%20chart.PNG)\
-![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20kibana%20data.PNG)\
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ssh%20auth%20kibana%20data.PNG)
+
+### 4) DOS Attack
+To conduct our DOS attack we used a script on github called pentmenu provided by GinjaChris. The link to this can be found [here](https://github.com/GinjaChris/pentmenu), and is also located in our resources page. We ran it from the Ubuntu box inside our environment and actually booted ourselves off the network until we shut down the computer dosing it. We may have been affecting all of 194 Saint Paul, I'm not sure but we definitely captured the traffic and observed a massive spike within a matter of seconds. The first thing we did was download the script by cloning the github repository and "chmod +x" the bash script so it was executable. Once running, it was as simple as following menu options in the script and pointing it at a target IP to complete this attack. This attack sent over 30,000 packets in just a few seconds.
+
+Here is a screenshot of the script menu interface. \
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/cap2.1.png)
+
+Here is a screenshot of the influx of netflow logs from our DoS attack \
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/cap2.png)
