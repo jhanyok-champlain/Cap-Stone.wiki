@@ -17,7 +17,7 @@ For the backdoor attack we used a combination of an FTP vulnerability and a netc
 Next is the Kibana Flow file showing the ftp connection. \
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ftp%20kibana%20info.PNG)
 
-Once the ftp connection has been made an attacker could set up a Netcat listener on the target machine. In this example we ran the following command on the target machine, this could be added to a boot script such as apache. Following settup up the listener we connected to the target machine from the kali attack machine. \
+Once the ftp connection has been made an attacker could set up a Netcat listener on the target machine. In this example we ran the following command on the target machine, this could be added to a boot script such as apache. Following setup up the listener we connected to the target machine from the kali attack machine. \
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/cap2.3.JPG)\
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/netcat%20exploit.PNG)
 
