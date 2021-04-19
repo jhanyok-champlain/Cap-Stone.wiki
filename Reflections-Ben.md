@@ -83,5 +83,8 @@ Honestly, we didn't do anything. I started work and Jon has already been trainin
 **Issues encountered and how you addressed them** \
 It's hard to run into issues when you aren't running
 
+**Skills acquired or strengthened and lessons learned** \
+Not from this project, but my skills as a security analyst have definitely improved these past couple weeks through handling incidents at work.
+
 **Thoughts/ideas that may impact the next week of work on your Capstone** \
 Well we still care about our grades and don't want to put all of our hard work up until this point to waste, so we will definitely be putting the time in to complete our tasks for the Sprint. I have been training full time at work, so this definitely has been and will continue to impact the amount of time I have to spend on my classes, but we'll make it work.
