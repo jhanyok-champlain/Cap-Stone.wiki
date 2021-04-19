@@ -78,7 +78,7 @@ None currently.
 
 ## Weeks 9 - 11
 **Summary of accomplishments, tasks worked on, tasks completed** \
-Honestly, we didn't accomplish anything. This is not meant to be disrespectful or inconsiderate towards you or this class, we have simply been too busy. I started my position at Accenture and Jon has been significantly occupied with training for is position at NuHarbor. Balancing my time between work and classes is quite a task, and unfortunately this one fell out of my immediate focus.
+Honestly, we didn't accomplish anything. This is not meant to be disrespectful or inconsiderate towards you or this class, we have simply been too busy. I started my position at Accenture and Jon has been significantly occupied with training for is position at NuHarbor. Balancing my time between work and classes is quite a task, and unfortunately this project fell out of my immediate focus.
 
 **Issues encountered and how you addressed them** \
 It's hard to run into issues when you aren't running.
