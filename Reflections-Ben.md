@@ -78,7 +78,7 @@ None currently.
 
 ## Weeks 9 - 11
 **Summary of accomplishments, tasks worked on, tasks completed** \
-Honestly, we didn't do anything. I started working full time and Jon has been heavily occupied with training for is Job.
+Honestly, we didn't accomplish anything substancial. I started my position at Accenture and Jon has been heavily occupied with training for is position at NuHarbor.
 
 **Issues encountered and how you addressed them** \
 It's hard to run into issues when you aren't running.
@@ -87,4 +87,4 @@ It's hard to run into issues when you aren't running.
 Not from this project, but my skills as a security analyst have definitely improved these past couple weeks through handling incidents at work.
 
 **Thoughts/ideas that may impact the next week of work on your Capstone** \
-Well we still care about our grades and don't want to put all of our hard work up until this point to waste, so we will definitely be putting the time in to complete our tasks for the Sprint. I have been training full time at work, so this definitely has been and will continue to impact the amount of time I have to spend on my classes, but we'll make it work.
+Well we still care about our grades and don't want to put to waste our hard work up until this point, so we will definitely be putting the time in to complete our tasks for this Sprint (and the last). I have been training full time at work, so this definitely has been and will continue to impact the amount of time I have to spend on my classes, but we'll make it work.
