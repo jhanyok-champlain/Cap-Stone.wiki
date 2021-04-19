@@ -78,7 +78,7 @@ None currently.
 
 ## Weeks 9 - 11
 **Summary of accomplishments, tasks worked on, tasks completed** \
-Honestly, we didn't accomplish anything substancial. I started my position at Accenture and Jon has been heavily occupied with training for is position at NuHarbor.
+Honestly, we didn't accomplish anything substancial. I started my position at Accenture and Jon has been significantly occupied with training for is position at NuHarbor.
 
 **Issues encountered and how you addressed them** \
 It's hard to run into issues when you aren't running.
