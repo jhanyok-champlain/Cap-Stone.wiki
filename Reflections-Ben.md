@@ -76,7 +76,7 @@ Brushed up on my ethical hacking skills with doing these different hacks.
 **Thoughts/ideas that may impact the next week of work on your Capstone** \
 None currently.
 
-## Weeks 9-11
+## Weeks 9 - 11
 **Summary of accomplishments, tasks worked on, tasks completed** \
 Honestly, we didn't do anything. I started work and Jon has already been training for his job too. Those have been our #1 priorties and since we stopped getting announcements / things popping up in Canvas regarding this class, we put it on the backburner and never really found the time to work on this project extensively.
 
