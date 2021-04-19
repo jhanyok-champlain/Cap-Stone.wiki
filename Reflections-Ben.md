@@ -78,10 +78,10 @@ None currently.
 
 ## Weeks 9 - 11
 **Summary of accomplishments, tasks worked on, tasks completed** \
-Honestly, we didn't do anything. I started work and Jon has already been training for his job too. Those have been our #1 priorties and since we stopped getting announcements / things popping up in Canvas regarding this class, we put it on the backburner and never really found the time to work on this project extensively.
+Honestly, we didn't do anything. I started working full time and Jon has been heavily occupied with training for is Job.
 
 **Issues encountered and how you addressed them** \
-It's hard to run into issues when you aren't running
+It's hard to run into issues when you aren't running.
 
 **Skills acquired or strengthened and lessons learned** \
 Not from this project, but my skills as a security analyst have definitely improved these past couple weeks through handling incidents at work.
