@@ -80,8 +80,8 @@ None currently.
 **Summary of accomplishments, tasks worked on, tasks completed** \
 Honestly, we didn't do anything. I started work and Jon has already been training for his job too. Those have been our #1 priorties and since we stopped getting announcements / things popping up in Canvas regarding this class, we put it on the backburner and never really found the time to work on this project extensively.
 
-**Issues encountered and how you addressed them** \ 
+**Issues encountered and how you addressed them** \
 It's hard to run into issues when you aren't running
 
-**Thoughts/ideas that may impact the next week of work on your Capstone** \ 
+**Thoughts/ideas that may impact the next week of work on your Capstone** \
 Well we still care about our grades and don't want to put all of our hard work up until this point to waste, so we will definitely be putting the time in to complete our tasks for the Sprint. I have been training full time at work, so this definitely has been and will continue to impact the amount of time I have to spend on my classes, but we'll make it work.
