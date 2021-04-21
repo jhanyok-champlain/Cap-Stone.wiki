@@ -25,3 +25,6 @@ This week has been slower. I have had a lot of work responsibilities and test to
 
 ### Week 8
 This week was very productive! We were able to run all of our attacks and successfully find them in the Netflow logs generated to the ELK stack. Once there we investigated the packets and found some anomalies. Some easier and some more difficult. An easer one for example was an ssh brute force which is easy to spot when there are hundreds of authentication attempts in a short period of time. For a hard one we setup a netcat listener on the Metasploitable box to resemble a backdoor. We were able to find that a port being used that was out of the ordinary along with a long session time can point to suspicious behavior. Other than that a good week, it was very nice out and had some time to get outside. Thank you!
+
+### Week 9-11
+Slow weeks, Bens and I are basically working fulltime at this point and we have very little to report for these weeks. We talked about how we would go about doing our alerts which we will do through elastalert on the elk stack. In the coming weeks we will create the searches for the incidents we ran against our test system in the previous weeks. 
