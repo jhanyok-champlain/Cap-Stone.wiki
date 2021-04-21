@@ -1,5 +1,5 @@
 ## General Resources
-| Resource      | Referance |
+| Resource      | Reference |
 | ----------------------| ----------- |
 | Cisco Netflow config      | https://www.youtube.com/watch?v=TZUW5lqzZDc  |
 | Cisco Netflow continued   | http://www.ruthvictor.com/pdf/Network_Monitoring_NetGain/Whitepaper/Cisco_NetFlow.pdf        |
@@ -11,14 +11,14 @@
 | Netflow Protocol Resource | https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml |
 
 ## PfSense Specific Resources
-| Resource      | Referance |
+| Resource      | Reference |
 | ------ | ------ |
 | Softflowd man page | http://manpages.ubuntu.com/manpages/bionic/man8/softflowd.8.html |
 | softflowd not working | https://forum.netgate.com/topic/109362/softflowd-not-generating-flows |
 | softflowd troubleshooting | https://redmine.pfsense.org/issues/10436 |
 
 ## Cisco Specific Resources 
-| Resource      | Referance |
+| Resource      | Reference |
 | ------ | ------ |
 | COM port on Windows | https://www.google.com/amp/s/windowsreport.com/device-manager-add-com-port/%3famp |
 | connect cisco devices via usb | https://www.prescientsolutions.com/blog/connect-cisco-device-via-usb-cable-using-putty/ |
