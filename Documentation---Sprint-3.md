@@ -5,7 +5,7 @@
 ---
 ### Task Write Ups
 ---
-### 1) Craft a search that locates netflow logs indicating a suspicious SSH connection
+### 1) Craft a search that locates netflow logs indicating a netcat listener
 
 **Outcome:**
 blah blah blah
