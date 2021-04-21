@@ -7,21 +7,26 @@
 ---
 ### 1) Craft a search that locates netflow logs indicating a suspicious SSH connection
 
+**Outcome:**
 blah blah blah
 
 
 ### 2) Craft a search that locates netflow logs indicating a DoS attack
 
+**Outcome:**
 blah blah blah
 
 ### 3) Craft a search that locates netflow logs indicating a brute force attempt
 
+**Outcome:**
 blah blah blah
 
 ### 4) Install and configure Elastalert
 
+**Outcome:**
 blah blah blah
 
 ### 5) Convert searches into Elastalert rules
 
+**Outcome:**
 blah blah blah
