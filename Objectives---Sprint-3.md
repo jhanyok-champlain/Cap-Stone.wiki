@@ -2,4 +2,4 @@
 - Craft a search to locate activity indicating a DoS attack 
 - Craft a search to locate activity indicating a brute force attempt
 - Install and configure Elastalert
-- Configure these searches as rules in Elastalert and send it somewhere
+- Write these searches as rules in Elastalert
