@@ -1,5 +1,5 @@
 - Craft a search to locate activity indicating a TCP listener (backdoor)
 - Craft a search to locate activity indicating a DoS attack 
 - Craft a search to locate activity indicating a brute force attempt
-- (Maybe) Craft a search to locate activity indicating a webshell / remote code execution was used
+- Install and configure Elastalert
 - Configure these searches as rules in Elastalert and send it somewhere
