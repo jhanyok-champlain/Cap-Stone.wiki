@@ -13,10 +13,21 @@ blah blah blah
 
 ### 2) Craft a search that locates netflow logs indicating a DoS attack
 
-**Outcome:**
-blah blah blah
+So the DoS attack was very successful. We were able to make an alert that would trigger in the event if more than a normal amount of Netflow packets. Over the past couple of months we found that there were roughly 1000 packets being monitored every 10 minutes. From this we make a search that took into account just that. We also found that even during high traffic times that there were only a few times that packets increased over 2500 in a 10 minute period.  Below is the elastalert alert that we created. 
 
-### 3) Craft a search that locates netflow logs indicating a brute force attempt
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ddos%20alert%201.PNG)
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ddos%20alert%202.PNG)
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ddos%20alert%203.PNG)
+
+We set the search to the index that our Netflow will be ingested too. We also chose to make the control amount of packets in a 10 minute period 1000 and set an alert to trigger if there were more than three times those events. Below is our alert going through the testing and coming back without an alert. 
+
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ddos%20alert%20test%20(normal).PNG)
+
+To test that our alert works functionally we changed the timeframe that the alert would look back to ensure that it would trigger. We set the timeframe to 45 days. So as long as there were more than 3000 events in that time an alert would trigger. This was a successful test as shown below. 
+
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ddos%20test%20alert%20(hit).PNG)
+
+### 3) Craft a search that locates netflow logs indicating a brute force attempt 
 
 **Outcome:**
 blah blah blah
