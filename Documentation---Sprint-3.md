@@ -27,6 +27,8 @@ To test that our alert works functionally we changed the timeframe that the aler
 
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ddos%20test%20alert%20(hit).PNG)
 
+This was a successful alert in the next sprint we will test this in production. 
+
 ### 3) Craft a search that locates netflow logs indicating a brute force attempt 
 
 **Outcome:**
