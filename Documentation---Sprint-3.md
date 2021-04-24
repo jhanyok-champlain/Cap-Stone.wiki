@@ -5,13 +5,7 @@
 ---
 ### Task Write Ups
 ---
-### 1) Craft a search that locates netflow logs indicating a netcat listener
-
-**Outcome:**
-blah blah blah
-
-
-### 2) Craft a search that locates netflow logs indicating a DoS attack
+### 1) Craft a search that locates netflow logs indicating a DoS attack
 
 So the DoS attack was very successful. We were able to make an alert that would trigger in the event if more than a normal amount of Netflow packets. Over the past couple of months we found that there were roughly 1000 packets being monitored every 10 minutes. From this we make a search that took into account just that. We also found that even during high traffic times that there were only a few times that packets increased over 2500 in a 10 minute period.  Below is the elastalert alert that we created. 
 
@@ -28,6 +22,11 @@ To test that our alert works functionally we changed the timeframe that the aler
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/ddos%20test%20alert%20(hit).PNG)
 
 This was a successful alert in the next sprint we will test this in production. 
+
+### 2) Craft a search that locates netflow logs indicating a netcat listener
+
+**Outcome:**
+blah blah blah
 
 ### 3) Craft a search that locates netflow logs indicating a brute force attempt 
 
