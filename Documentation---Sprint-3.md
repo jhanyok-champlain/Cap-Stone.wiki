@@ -36,10 +36,10 @@ blah blah blah
 
 ### 4) Install and configure Elastalert
 
-**Outcome:**
-blah blah blah
+We configured Elastalert using the following resource. Once we set it up there were some changes we had to make, here is the config file after giving it our specific configuration. 
+
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/config.yaml%20elastalert.PNG)
 
 ### 5) Convert searches into Elastalert rules
 
-**Outcome:**
-blah blah blah
+We took the searches that we used from the attacks and modified them into Elastalert. We were not able to create a search to find a remote code execution. This type of attack is meant to look on the networking level like a normal request and solidifies the fact that not security solution is absolute. 
