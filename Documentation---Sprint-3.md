@@ -33,8 +33,7 @@ For this search we are checking for Netflow longs that are on ports that are not
 
 For our ssh search we are looking for more then 6 attempts in a 10 minute period. This should catch an ssh brute force attempt. 
 
-https://github.com/jhanyok-champlain/Cap-Stone/blob/master/ssh_alert.PNG
-
+![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/ssh_alert.PNG)
 
 ### 4) Install and configure Elastalert
 
