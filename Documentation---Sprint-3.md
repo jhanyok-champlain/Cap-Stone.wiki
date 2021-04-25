@@ -37,7 +37,7 @@ For our ssh search we are looking for more then 6 attempts in a 10 minute period
 
 ### 4) Install and configure Elastalert
 
-We configured Elastalert using the following [resource.](https://kifarunix.com/configure-elk-stack-alerting-with-elastalert/). Once we set it up there were some changes we had to make, here is the config file after giving it our specific configuration. 
+We configured Elastalert using the following [resource](https://kifarunix.com/configure-elk-stack-alerting-with-elastalert/). Once we set it up there were some changes we had to make, here is the config file after giving it our specific configuration. 
 
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/config.yaml%20elastalert.PNG)
 
