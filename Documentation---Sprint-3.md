@@ -1,5 +1,5 @@
 ### This page will host the documentation for Sprint 3.
-**Our video recording for our sprint overview, met and unmet objectives, and hands on demonstration can be found [here](INSERT LINK)** \
+**Our video recording for our sprint overview, met and unmet objectives, and hands on demonstration can be found [here](https://drive.google.com/file/d/19pJG7kG00LuluCMDKiEDTfX4d3uXPrhF/view?ts=6085c6f3)** \
 **All resources / links used in this Sprint can be found [here](https://github.com/jhanyok-champlain/Cap-Stone/wiki/Resources---Sprint-3)**
 
 ---
