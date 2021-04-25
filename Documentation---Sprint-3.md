@@ -25,7 +25,7 @@ This was a successful alert in the next sprint we will test this in production.
 
 ### 2) Craft a search that locates netflow logs indicating a netcat listener
 
-For this search we are checking for Netflow longs that are on ports that are not traditionally used in our environment. This could be used in production if there are only some ports that are being used. For example a PowerStation may only use a handful of port for production. In this alert we are searching for any netflow taking palec on port 6969 which is the port we are using for the netcat connection during the reverse_tcp remote shell attack. 
+For this search we are checking for Netflow longs that are on ports that are not traditionally used in our environment. This could be used in production if there are only some ports that are being used. For example a PowerStation may only use a handful of port for production. In this alert we are searching for any netflow taking place on port 6969 which is the port we are using for the netcat connection during the reverse_tcp remote shell attack. 
 
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/image-dump/netstat%20alert%20test.PNG)
 
