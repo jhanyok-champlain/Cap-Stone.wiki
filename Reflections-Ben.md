@@ -99,5 +99,5 @@ We didn't run into any substantial issues.
 **Skills acquired or strengthened and lessons learned** \
 I haven't really learned or strengthened too much other than becoming more familiar with Elastalert.
 
-**Thoughts/ideas that may impact the next week of work on your Capstone** \
-Nothing! There is no next week of work on my Capstone :)
+**Unexpected twists or unfinished work associated with your project** \
+There were a couple of these along the way. The first unexpected twist is we went from virtualization to hardware. The second twist was when our netflow configuration's refused to cooperate with us. The third twist was when we DoS attacked ourselves and had to hard shutdown the server hosting the VM that was running the attack. Unfinished work is we were never really able to get a generalized version of these alerts. The alerts worked for our own personal environment but there is always going to be differences from environment to environment which would require altering of the alert rules.
