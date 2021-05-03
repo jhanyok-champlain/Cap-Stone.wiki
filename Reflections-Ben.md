@@ -88,3 +88,16 @@ Not from this project, but my skills as a security analyst have definitely impro
 
 **Thoughts/ideas that may impact the next week of work on your Capstone** \
 Well we still care about our grades and don't want to put to waste our hard work up until this point, so we will definitely be putting the time in to complete our tasks for this Sprint (and the last). I have been training full time at work, so this definitely has been and will continue to impact the amount of time I have to spend on my classes, but we'll make it work.
+
+## Weeks 12 - 15
+**Summary of accomplishments, tasks worked on, tasks completed** \
+In these last few weeks we were able to install and configure Elastalert on our server. This would intake information from our ELK stack and generate an alert once a specific threshold of log traffic is breached. We were also able to refine and test these alerts in Sprint 4.
+
+**Issues encountered and how you addressed them** \
+We didn't run into any substantial issues.
+
+**Skills acquired or strengthened and lessons learned** \
+I haven't really learned or strengthened too much other than becoming more familiar with Elastalert.
+
+**Thoughts/ideas that may impact the next week of work on your Capstone** \
+Nothing! There is no next week of work on my Capstone :)
