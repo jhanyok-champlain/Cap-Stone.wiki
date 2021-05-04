@@ -28,3 +28,6 @@ This week was very productive! We were able to run all of our attacks and succes
 
 ### Week 9-11
 Slow weeks, Bens and I are basically working fulltime at this point and we have very little to report for these weeks. We talked about how we would go about doing our alerts which we will do through elastalert on the elk stack. In the coming weeks we will create the searches for the incidents we ran against our test system in the previous weeks. 
+
+### Week 12-14
+We finished up the remaining of sprint three. We used the Elastalert functionality that is recommended by ELK. It worked very well. In other news, finishing up all the assignments for school and still chugging along with my work. We will be finishing up our capstone this week. Thanks for a great year!
