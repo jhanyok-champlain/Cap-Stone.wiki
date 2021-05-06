@@ -21,6 +21,7 @@ The end goal for this project will be to create security alerts based on statist
 * [[ Objectives - Sprint 3 ]]
 * [[ Resources - Sprint 3 ]]
 * [[ Documentation - Sprint 3 ]]
+
 ## Sprint 4
 * [[ Deliverable Statement - Sprint 4 ]]
 * [[ Objectives - Sprint 4 ]]
@@ -48,4 +49,3 @@ The end goal for this project will be to create security alerts based on statist
 * [[ References ]]
 * [[ Topic Decomposition ]]
 * [[ Archive ]]
-
