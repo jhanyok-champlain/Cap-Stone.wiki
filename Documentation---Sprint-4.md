@@ -1,7 +1,7 @@
 ### General
 For testing our alerts we will do a similar process to sprint three where we take advantage of the built-in testing tools provided by Elastalert. This involves running a python script which will instruct elastalert to search back 10 minutes in our log data for a pattern which matches a given rule. Once we run one of our attacks, we will run the python script and see whether or not this rule detected the activity. The following will be run to capture the past ten minutes of data. 
 
-![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/running%20brute%20alerting.PNG)
+`elastalert-test-rule --config <path-to-config-file> example_rules`
 
 From this we will get a prompt that shows us if our attacks are being picked up. We will run this test immediately after we get confirmation of the attack taking place. 
 
