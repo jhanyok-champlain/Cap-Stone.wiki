@@ -12,7 +12,7 @@ For this alert execution we ran the ssh login auxiliary brute force that is foun
 
 ![](https://github.com/jhanyok-champlain/Cap-Stone/blob/master/brute%20force%20alerts.PNG)
 
-We can see from the above output that the alert checked he last 10 minutes to see if there were an abnormal amount of ssh packets. This happened 6X the threshold as indicated by the 6 alerts. 
+We can see from the above output that the alert checked he last 10 minutes to see if there were an abnormal amount of ssh packets. 
 
 ### 2) Capture the execution of a backdoor netcat listener through an alert. 
 Again for this alert we are checking the last ten minutes and in production would setup a way to run the alerts on a schedule (probably every ten minutes.) We are using the same testing functionality as in part 1. Here is the output of the alert running and checking the past ten minutes for traffic on port 6969. This represents a port that would not see traffic normally. in a production environment we would see a range of ports that would not be used and could add more to make a list of ports that would if seen in netflow would trigger an alert. 
