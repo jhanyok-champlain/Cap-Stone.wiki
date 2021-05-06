@@ -16,4 +16,4 @@ For this alert execution we ran the ssh login auxiliary brute force that is foun
 Again for this alert we are checking the last ten minutes and in production would setup a way to run the alerts on a schedule (probably every ten minutes.) We are using the same testing functionality as in part 1. Here is the output of the alert running and checking the past ten minutes for traffic on port 6969. This represents a port that would not see traffic normally. in a production environment we would see a range of ports that would not be used and could add more to make a list of ports that would if seen in netflow would trigger an alert. 
 
 ### 3) Capture a DoS attack against our system from an alert. 
-
+For the DoS attack we are using the same concept as above. Pulling from the attacks done in sprint 2 and checking the alerts from sprint 3 to see if anything trigger. Below is our result. 
