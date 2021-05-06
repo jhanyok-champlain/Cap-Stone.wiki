@@ -10,9 +10,10 @@ From this we will get a prompt that shows us if our attacks are being picked up.
 This is just testing in a production environment we understand that we would setup these alerts in a manner that would run them automatically on a set schedule and send alerts to an email or through a pbx system. However, these tasks are not in the scope of this project. 
 
 ### 1) Capturing a brute force attempt through an elastalert. 
-For this alert execution we ran the ssh login auxiliary brute force that is found within the Metasploit console. We used a VM located on Jon's desktop and attacked the router which is located at 192.168.1.1 on our local network. 
+For this alert execution we ran the ssh login auxiliary brute force that is found within the Metasploit console. We used a VM located on Jon's desktop and attacked the a metasploitable box that is sitting outside our network on Bens desktop. We understand that this is backwards to a real attack as stated in Sprint 2 but given the infrastructure of Champlain's networks it is our best workaround. 
 
 ### 2) Capture the execution of a backdoor netcat listener through an alert. 
+Again for this alert we are checking the last ten minutes and in production would setup a way to run the alerts on a schedule (probably every ten minutes.) We are using the same testing functionality as in part 1. Here is the output of the alert running and checking the past ten minutes for traffic on port 6969. This represents a port that would not see traffic normally. in a production environment we would see a range of ports that would not be used and could add more to make a list of ports that would if seen in netflow would trigger an alert. 
 
 ### 3) Capture a DoS attack against our system from an alert. 
 
